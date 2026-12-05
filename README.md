@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/expiring-onewo
 print(df.head())
 ```
 
-Also on [Kaggle](https://www.kaggle.com/datasets/uniquedomains/expiring-one-word-domains).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/expiring-one-word-domains"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/expiring-oneword-domains"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain            | status   | purchase_price | renewal_price | attractiveness | demand | length |
-| ----------------- | -------- | -------------- | ------------- | -------------- | ------ | ------ |
-| earthworms.cloud  | expiring | —              | —             | medium         | low    | 10     |
-| internet.shoes    | expiring | —              | —             | high           | high   | 8      |
-| spanking.us       | expiring | —              | —             | high           | low    | 8      |
-| signature.reviews | expiring | —              | —             | high           | low    | 9      |
-| basics.news       | expiring | —              | —             | high           | low    | 6      |
-| synthetic.care    | expiring | —              | —             | high           | low    | 9      |
-| onto.email        | expiring | —              | —             | high           | low    | 4      |
-| shipped.co        | expiring | —              | —             | high           | low    | 7      |
-| rich.ca           | expiring | —              | —             | high           | medium | 4      |
-| phr.homes         | expiring | —              | —             | high           | low    | 3      |
-| mode.discount     | expiring | —              | —             | high           | low    | 4      |
-| shiny.partners    | expiring | —              | —             | high           | medium | 5      |
-| remote.autos      | expiring | $684.64        | —             | high           | medium | 6      |
-| arcus.gay         | expiring | —              | —             | high           | medium | 5      |
-| ferrous.beer      | expiring | —              | —             | high           | low    | 7      |
-| coins.cheap       | expiring | —              | —             | high           | medium | 5      |
-| ship.dance        | expiring | —              | —             | high           | medium | 4      |
-| them.earth        | expiring | —              | —             | high           | low    | 4      |
-| made.uk           | expiring | —              | —             | high           | low    | 4      |
-| jacks.sh          | expiring | —              | —             | high           | low    | 5      |
+| domain            | status   | purchase_price | renewal_price | demand | length |
+| ----------------- | -------- | -------------- | ------------- | ------ | ------ |
+| abc.associates    | expiring | —              | —             | medium | 3      |
+| abcd.club         | expiring | —              | —             | low    | 4      |
+| abstracts.io      | expiring | —              | —             | low    | 9      |
+| abundant.ink      | expiring | —              | —             | medium | 8      |
+| academy.contact   | expiring | —              | —             | low    | 7      |
+| accepting.org     | expiring | —              | —             | low    | 9      |
+| access.delivery   | expiring | —              | —             | medium | 6      |
+| accountability.io | expiring | —              | —             | low    | 14     |
+| accountability.to | expiring | —              | —             | low    | 14     |
+| acetate.pro       | expiring | —              | —             | low    | 7      |
+| add.global        | expiring | —              | —             | low    | 3      |
+| adequate.space    | expiring | —              | —             | low    | 8      |
+| adolescent.top    | expiring | —              | —             | low    | 10     |
+| advantage.org     | expiring | —              | —             | medium | 9      |
+| aestivate.xyz     | expiring | —              | —             | low    | 9      |
+| afebrile.beer     | expiring | —              | —             | low    | 8      |
+| agave.builders    | expiring | —              | —             | low    | 5      |
+| agency.lifestyle  | expiring | —              | —             | low    | 6      |
+| agentic.claims    | expiring | —              | —             | high   | 7      |
+| agentic.loan      | expiring | —              | —             | high   | 7      |
 
 ## What is in the data
 
