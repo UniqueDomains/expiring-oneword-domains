@@ -35,11 +35,13 @@ The first 20 names of the file in alphabetical order.
 | abstracts.io      | expiring | —              | —             | low    | 9      |
 | abundant.ink      | expiring | —              | —             | medium | 8      |
 | academy.contact   | expiring | —              | —             | low    | 7      |
+| academy.monster   | expiring | —              | —             | low    | 7      |
 | accepting.org     | expiring | —              | —             | low    | 9      |
 | access.delivery   | expiring | —              | —             | medium | 6      |
 | accountability.io | expiring | —              | —             | low    | 14     |
 | accountability.to | expiring | —              | —             | low    | 14     |
 | acetate.pro       | expiring | —              | —             | low    | 7      |
+| actively.ca       | expiring | —              | —             | low    | 8      |
 | add.global        | expiring | —              | —             | low    | 3      |
 | adequate.space    | expiring | —              | —             | low    | 8      |
 | adolescent.top    | expiring | —              | —             | low    | 10     |
@@ -48,8 +50,6 @@ The first 20 names of the file in alphabetical order.
 | afebrile.beer     | expiring | —              | —             | low    | 8      |
 | agave.builders    | expiring | —              | —             | low    | 5      |
 | agency.lifestyle  | expiring | —              | —             | low    | 6      |
-| agentic.claims    | expiring | —              | —             | high   | 7      |
-| agentic.loan      | expiring | —              | —             | high   | 7      |
 
 ## What is in the data
 
