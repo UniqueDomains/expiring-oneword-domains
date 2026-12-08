@@ -1,6 +1,7 @@
 id,domain,status,purchase_price,renewal_price,attractiveness,demand,length,registrar,created_at,expires_at
 53402df2-62fd-40cd-a88e-b1a1555ed9e4,earthworms.cloud,expiring,,,medium,low,10,Tucows Domains Inc.,09/01/2026 16:43,09/01/2027 16:43
 d70df342-d418-4b40-8726-3a779f6c64d9,internet.shoes,expiring,,,high,high,8,"Spaceship, Inc.",28/12/2025 15:23,28/12/2026 15:23
+3a1c5414-2283-4e5b-b6bc-0198a8059833,hustings.id,expiring,,,high,low,8,PANDI Registrar,31/12/2023 14:38,31/12/2026 23:59
 97b3417e-b195-4a0c-8770-8f525cc7e45a,spanking.us,expiring,,,high,low,8,"Spaceship, Inc.",12/12/2019 00:02,12/12/2026 00:02
 3b24c7e8-b6e3-46f6-a894-ca85b154361f,signature.reviews,expiring,,,high,low,9,"CSC Corporate Domains, Inc.",18/12/2014 01:11,18/12/2026 01:11
 4ce4a3b3-c809-43c2-aff5-7015ee778a6c,basics.news,expiring,,,high,low,6,"NameCheap, Inc.",22/12/2025 08:23,22/12/2026 08:23
@@ -24,7 +25,6 @@ c042fb36-52c5-4d45-994d-550de1bee09c,troops.com,expiring,,,high,low,6,"GoDaddy.c
 f8ff6d8e-5cd1-4e21-8c73-1f4da4475216,engineers.ninja,expiring,,,high,low,9,"Name.com, Inc.",05/01/2026 18:01,05/01/2027 18:01
 1369b042-e519-4aa8-b163-5524569b42b5,pharma.digital,expiring,,,high,low,6,"Global Domains International, Inc. DBA DomainCostClub.com",05/01/2026 15:15,05/01/2027 15:15
 be488861-d0a7-46bf-b7c9-3fc00e9ee9f6,foil.solutions,expiring,,,high,medium,4,"GoDaddy.com, LLC",24/12/2016 10:38,24/12/2026 10:38
-52b110b3-8a40-48d0-b832-ed59ba34aac6,chestnut.life,expiring,,,high,low,8,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,07/12/2025 15:15,07/12/2026 15:15
 f0b447d6-271e-4256-b326-53cafc8e6ad8,dating.site,expiring,,,high,low,6,Dynadot Inc,31/12/2020 08:47,31/12/2026 23:59
 73b05047-9f9a-4b39-b109-370e36b626fd,acetate.pro,expiring,,,high,low,7,Mesh Digital Limited,09/12/2025 14:19,09/12/2026 14:19
 0a86c462-74e6-4952-a0cd-0f1c18871005,edelweiss.in,expiring,,,high,low,9,Gandi SAS,11/01/2007 12:04,11/01/2027 12:04
@@ -39,11 +39,13 @@ a8dd307d-a25f-447f-a160-274bc1c7460b,labyrinth.page,expiring,,,high,low,9,Square
 dcd06fb9-1ad0-4c52-8872-33f42ac8aa30,freeloader.app,expiring,,,high,low,10,"GoDaddy.com, LLC",22/12/2022 23:59,22/12/2026 23:59
 9ff0b4df-dd31-4b81-be47-36043db945fb,cdc.lol,expiring,,,high,low,3,Porkbun LLC,19/12/2025 19:06,19/12/2026 23:59
 99f105b8-8d43-4ffb-90ce-a286b108588d,advantage.org,expiring,,,high,medium,9,"eNom, LLC",14/01/1997 05:00,13/01/2027 05:00
+834aa03b-4f70-42c8-b2da-63c8735ec90e,menarche.in,expiring,,,high,low,8,GoDaddy,13/01/2020 09:45,13/01/2027 09:45
 aa1e3feb-61cb-4696-a5cb-fe6b3ca6f0c5,punk.ink,expiring,,,high,medium,4,Cronon GmbH,27/12/2021 21:55,27/12/2026 23:59
 dd0d8f27-b00f-4b0b-b174-977283bcb07a,suave.tv,expiring,,,high,low,5,Dynadot Inc,13/12/2020 09:01,13/12/2026 09:01
 dfea7f86-59a2-44f2-93f5-4b31abf2f627,collector.autos,expiring,,,high,low,9,Porkbun LLC,22/12/2025 04:43,22/12/2026 23:59
 de261513-f8ca-4fc1-8f51-52ec586a4a10,luxury.vc,expiring,,,high,low,6,OVH SAS,14/01/2014 14:21,14/01/2027 14:21
 a9bbc142-84db-4597-85ce-2aa07cd11e7e,dwelling.now,expiring,,,high,low,8,Dynadot Inc,13/12/2024 18:05,13/12/2026 18:05
+038dd5e6-8c1a-4a37-93db-40b8e7ea8b04,untethered.xyz,expiring,,,high,medium,10,"Wild West Domains, LLC",19/01/2019 23:35,19/01/2027 23:59
 623c6b0f-ae9b-46b0-9296-81f3590870dd,replay.nyc,expiring,,,high,low,6,"GoDaddy.com, LLC",19/12/2023 21:11,19/12/2026 21:11
 a207347b-c855-492a-b1f0-dcea6ec0e92d,operative.tech,expiring,,,high,medium,9,Squarespace Domains LLC,02/01/2019 16:14,02/01/2027 23:59
 3a447922-0bfb-43d7-9fa9-3086632feefa,inmemory.app,expiring,,,high,low,9,Namecheap Inc.,10/12/2024 08:47,10/12/2026 08:47
@@ -68,14 +70,12 @@ e515a75e-338d-46c4-8c0d-dfa74a44c038,springtime.mobi,expiring,,,high,low,11,"GoD
 d8401e82-6fd6-464d-a395-5dbe5aec14c1,holon.computer,expiring,,,high,low,5,"GoDaddy.com, LLC",17/01/2024 20:26,17/01/2027 20:26
 e35bbfe6-a653-4333-b1ff-4914a67719e1,iia.report,expiring,,,high,low,3,Squarespace Domains II LLC,05/01/2021 17:05,05/01/2027 17:05
 009399bf-1bee-462b-9800-2f2cfab982b2,draft.house,expiring,,,high,low,5,Dynadot Inc,02/01/2019 23:24,02/01/2027 23:24
-36b869da-b165-48ad-b536-ecfc4c3f620e,agave.builders,expiring,,,high,low,5,Squarespace Domains II LLC,20/12/2019 16:05,20/12/2026 16:05
 b9514304-df2c-42a5-ba37-65be43ce59a3,abcd.club,expiring,,,high,low,4,"NameCheap, Inc.",27/12/2023 17:18,27/12/2026 17:18
 eb5266f3-c76d-49a2-a80c-4e26e80ca0e3,celebrity.tv,expiring,,,high,medium,9,Dynadot Inc,15/01/2010 17:59,15/01/2027 17:59
 18a10ee2-3214-4cc6-bbd3-916e9e5b2f53,executing.earth,expiring,,,high,low,9,"GoDaddy.com, LLC",12/01/2020 15:22,12/01/2027 15:22
 9fa37706-e2d8-4715-a17b-dd999dbc67ad,complex.trade,expiring,,,high,low,7,"eNom, LLC",12/12/2014 12:44,11/12/2026 23:59
 5be73aef-f619-47f9-b225-fdefe3b65b48,luminescence.email,expiring,,,high,low,12,Squarespace Domains II LLC,09/12/2021 19:21,09/12/2026 19:21
 18b88cf1-6ee9-4e03-9556-f1ea49e5e4cb,wave.software,expiring,,,high,high,4,Squarespace Domains II LLC,19/12/2022 20:45,19/12/2026 20:45
-eb4585d2-7311-45cb-b744-fbec88f8ef03,flared.xyz,expiring,,,high,low,6,"Amazon Registrar, Inc.",09/01/2020 14:38,09/01/2027 23:59
 29c92954-a39f-465a-98e3-8cc4a4793a3e,nova.business,expiring,,,high,high,4,"Spaceship, Inc.",09/01/2021 12:54,09/01/2027 12:54
 a92bc00e-bfd3-4190-8236-b7cb371c4b63,duplicate.io,expiring,,,high,low,9,Dynadot Inc,14/01/2019 10:11,14/01/2027 10:11
 dca0da36-479f-40b2-a5c1-8d0c0237b451,emi.one,expiring,,,high,low,3,Tucows Domains Inc.,13/01/2019 18:05,13/01/2027 18:05
@@ -85,7 +85,6 @@ e15c9661-ec2a-4a8f-aa28-7cd5d00090c5,skyline.city,expiring,,,high,low,7,"DNSPod,
 563b7dfc-a9c2-4ae4-8ceb-068a4aa3bd8b,grumpy.monster,expiring,,,high,low,6,"NameCheap, Inc.",12/12/2025 07:31,12/12/2026 23:59
 511b0d4a-712c-46fa-b078-5b0707c4117b,carine.it,expiring,,,high,low,6,,18/11/1998 00:00,18/12/2026 00:00
 2083522e-fdfa-4321-8645-4cc8f067cc15,rust.holiday,expiring,,,high,medium,4,Squarespace Domains II LLC,10/12/2021 05:26,10/12/2026 05:26
-2098b3cc-2b20-456b-bfc2-9de8c8d3f66d,faster.plumbing,expiring,,,high,medium,6,"Amazon Registrar, Inc.",11/01/2026 07:33,11/01/2027 07:33
 4c3e1e04-1200-4768-a6dc-9cb090805344,awareness.info,expiring,,,high,low,9,Unstoppable Domains Inc,15/12/2010 10:13,15/12/2026 10:13
 d591b89e-3332-47ba-9199-f965c6f77db3,promoting.it,expiring,,,high,low,9,,14/01/2005 00:00,14/01/2027 00:00
 937d765e-ba46-49b5-b240-a69aafe05754,notoriety.club,expiring,,,high,low,9,"Cloudflare, Inc.",10/01/2026 02:00,10/01/2027 02:00
@@ -105,6 +104,7 @@ aa089231-401e-4716-ab83-ff6e0a17f718,mystic.golf,expiring,,,high,medium,6,"GoDad
 b08fdd10-f8d7-40fe-a2f6-27d1a2830178,grin.solutions,expiring,,,high,low,4,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,18/12/2024 14:19,18/12/2026 14:19
 e42a057a-43a3-4bb7-b978-d6e8f2cde614,skysail.online,expiring,,,high,low,7,"GoDaddy.com, LLC",13/12/2025 21:56,13/12/2026 23:59
 d9174a15-3d78-4058-a5b6-953f394b20c0,treasure.pro,expiring,,,high,low,8,GoDaddy Online Services Cayman Islands Ltd.,30/12/2008 00:00,30/12/2026 00:00
+1d391aa6-3729-4ad1-bf24-583bb868136a,xenogeneic.com,expiring,,,high,low,10,"GoDaddy.com, LLC",09/12/2019 21:41,09/12/2026 21:41
 52c9ffb9-4201-4d2a-b48c-89c0dce01c04,spring.im,expiring,,,high,medium,6,,,02/01/2027 00:59
 6797151d-1ef4-48ef-8dbe-a6576b3fba0b,stay.solutions,expiring,,,high,low,4,Netregistry Wholesale Pty Ltd,12/01/2026 21:57,12/01/2027 21:57
 d5bdcf58-15ee-4c1e-bfb6-ec6b4ed0184b,lumen.best,expiring,,,high,low,5,"Spaceship, Inc.",05/01/2026 22:49,05/01/2027 23:59
@@ -112,7 +112,6 @@ d5bdcf58-15ee-4c1e-bfb6-ec6b4ed0184b,lumen.best,expiring,,,high,low,5,"Spaceship
 cdbc9977-9d68-4747-bbf7-cabb4eff2d66,oak.academy,expiring,,,high,low,3,"GoDaddy.com, LLC",11/12/2018 16:31,11/12/2026 16:31
 0e6fd828-8c18-496c-90f6-73ab8481ad0b,aggie.my,expiring,,,high,low,5,Tucows Domains Inc.,12/12/2024 13:37,12/12/2026 13:37
 01ad4344-a5a2-45bc-86e6-4420361e8700,ole.email,expiring,,,high,low,3,Cronon GmbH,17/01/2023 20:40,17/01/2027 20:40
-379ee8b0-2b2b-4490-8b61-7fff3453d3db,unleashed.money,expiring,,,high,medium,9,"GoDaddy.com, LLC",07/12/2023 14:59,07/12/2026 14:59
 dfdc1a03-70fc-4753-870b-7323b382907e,natural.consulting,expiring,,,high,medium,7,Porkbun LLC,05/01/2019 00:36,05/01/2027 00:36
 9c771a1f-7b6f-45ac-a06c-2a7d192736b5,trades.show,expiring,,,high,medium,6,Dynadot Inc,18/12/2025 17:00,18/12/2026 17:00
 78062911-6e79-4117-8df8-2692038c9858,sport.bayern,expiring,,,high,medium,5,"PSI-USA, Inc. dba Domain Robot",17/01/2018 08:30,17/01/2027 08:30
@@ -128,7 +127,6 @@ b8fe95ce-5ff3-4ebc-8a37-e607af495448,egg.yachts,expiring,,,high,low,3,Porkbun LL
 bdfc3e50-f533-41c8-adcb-e4bd146bb049,career.academy,expiring,,,high,low,6,Porkbun LLC,20/12/2017 04:18,20/12/2026 04:18
 ebf64247-8175-47cb-9536-1f359bd28958,weed.restaurant,expiring,,,high,low,4,Squarespace Domains II LLC,04/01/2018 04:38,04/01/2027 04:38
 11b620e3-f9de-4e54-9f71-fb099c0bb2a7,passive.ventures,expiring,,,high,low,7,Hosting Concepts B.V. d/b/a Registrar.eu,17/12/2019 16:32,17/12/2026 16:32
-f390c5c3-4789-42e3-9368-c52c21f54cd2,xyris.online,expiring,,,high,low,5,PDR Ltd. d/b/a PublicDomainRegistry.com,07/12/2025 19:55,07/12/2026 23:59
 fb5acb0d-336b-4481-bef4-4d0f44dc13c3,brutal.in,expiring,,,high,low,6,Suryanandan.net,20/12/2018 20:01,20/12/2026 20:01
 cc3bbb6b-24b6-4f30-a316-997e5774e0e0,discourse.website,expiring,,,high,medium,9,"NameCheap, Inc.",08/01/2026 09:02,08/01/2027 23:59
 6e947bc9-5116-41d9-b1bb-3b0d29bc1dc2,nudges.dev,expiring,,,high,medium,6,Tucows Domains Inc,10/12/2025 16:53,10/12/2026 16:53
@@ -137,7 +135,6 @@ e9e40365-0fef-4fb8-9602-d0f0f349fa0b,marketplace.blog,expiring,,,high,medium,11,
 7f469b3c-d28f-484a-bb00-70e425230bcc,squishy.com,expiring,,,high,medium,7,PDR Ltd. d/b/a PublicDomainRegistry.com,07/01/2003 07:12,07/01/2027 07:12
 293d9084-eb84-46d9-bb10-93c6d64e22da,check.consulting,expiring,,,high,low,5,"HOSTINGER operations, UAB",31/12/2025 18:09,31/12/2026 18:09
 f7dc88e9-3f34-4201-a961-e29c0667075f,joey.red,expiring,,,high,low,4,"NameCheap, Inc.",18/01/2015 18:38,18/01/2027 18:38
-52561be6-a7cf-4d7a-bdcd-8164263f9619,mre.one,expiring,,,high,low,3,"Spaceship, Inc.",07/12/2022 16:20,07/12/2026 16:20
 cfbdb0cd-01a7-4b35-b9fd-c1be7fa80362,fireside.co,expiring,,,high,medium,8,"GoDaddy.com, LLC",17/01/2021 17:00,17/01/2027 23:59
 7c5fff70-7e30-4356-b14c-4d271c85c062,arrive.cam,expiring,,,high,low,6,"NameCheap, Inc.",13/01/2026 22:35,13/01/2027 23:59
 82323e08-f673-4e3d-8913-db7406017f00,cherry.it,expiring,,,high,medium,6,,26/03/2003 00:00,09/01/2027 00:00
@@ -156,6 +153,7 @@ e1767f51-93a6-46b4-b3c5-49c80a266905,scheme.beer,expiring,,,high,medium,6,"NameC
 903d8e99-0e36-4d43-b069-a6f912355c77,babies.best,expiring,,,high,low,6,NETIM SAS,12/12/2024 07:43,12/12/2026 23:59
 ce4ce4c9-b9f4-47f2-825f-a0ae189640e5,massive.bid,expiring,,,high,low,7,"NameCheap, Inc.",11/01/2026 09:38,11/01/2027 09:38
 65a00a8f-c684-4558-b658-1024c7e8abd6,observability.now,expiring,,,high,medium,13,Porkbun LLC,23/12/2025 02:49,23/12/2026 02:49
+6c67e955-8d25-41f9-ba73-67431f97b80e,uptown.id,expiring,,,high,medium,6,PT Cloud Hosting Indonesia,13/01/2018 06:06,13/01/2027 23:59
 f31a8bf1-2dfc-47ea-9c68-ac7f091a71d4,sabbatical.site,expiring,,,high,low,10,"NameCheap, Inc.",11/01/2026 21:15,11/01/2027 23:59
 8b813347-7c29-49af-b5a9-060ed8ffa18a,experiment.world,expiring,,,high,low,10,"URL Solutions, Inc.",03/01/2019 19:54,03/01/2027 19:54
 e0ff09fc-1237-4402-9ea2-92442bc10200,fastball.xyz,expiring,,,high,low,8,"Spaceship, Inc.",10/01/2022 21:23,10/01/2027 23:59
@@ -188,7 +186,6 @@ e2e31d0d-7f4e-4ddc-a266-8b6c32ca0622,gibson.computer,expiring,,,high,medium,6,PD
 e9d1a4d4-d861-42d5-bb27-f2ab9c8fbcd5,armadillo.network,expiring,,,high,low,9,Squarespace Domains II LLC,24/12/2020 15:56,24/12/2026 15:56
 8a24a7d3-b2da-468c-8828-26aed2df77d1,latimeria.it,expiring,,,high,low,9,,14/12/2025 19:18,14/12/2026 00:00
 e6f11078-b0b6-4e1e-956b-c3712b504bab,watercolor.photography,expiring,,,high,low,10,Squarespace Domains II LLC,09/01/2021 14:42,09/01/2027 14:42
-9de0aa65-d937-4aa7-8eac-a33cf261015f,mail.salon,expiring,,,high,high,4,"Name.com, Inc.",04/01/2026 20:00,04/01/2027 20:00
 b068006c-a2d7-47ed-a8ae-c8ed39cde94e,sclerosis.ca,expiring,,,high,low,9,Rebel.ca Corp.,09/12/2025 00:45,09/12/2026 00:45
 0f903ffa-465f-4007-a23a-e8c3109075e5,risk.ca,expiring,,,high,medium,4,BareMetal.com inc,02/01/2005 19:22,02/01/2027 05:00
 cd518d4a-734b-409e-9238-39a2e29e18ff,insane.food,expiring,,,high,low,6,NAMECHEAP,12/01/2026 16:50,12/01/2027 16:50
@@ -231,7 +228,6 @@ cf546efb-efe7-41ff-baeb-5a7ded225ea4,skins.tools,expiring,,,high,low,5,"NameChea
 2033ab54-4b6a-44a3-bc71-b9c2452535ba,hire.pub,expiring,,,high,low,4,"DNSPod, Inc.",06/01/2026 10:32,06/01/2027 10:32
 f0c5f7d3-30a1-46c2-a219-5657f10cd13d,lobby.ca,expiring,,,high,medium,5,Go Get Canada Domain Registrar Ltd.,08/01/2003 17:01,08/01/2027 05:00
 e9f4a476-eb1a-4137-856d-fbf64c818fe3,main.school,expiring,,,high,medium,4,DropCatch.com 393 LLC,16/12/2025 15:15,16/12/2026 15:15
-bb434fcc-a223-4eeb-8d7a-dc3d7bdeda79,lap.info,expiring,,,high,low,3,InterNetX GmbH,07/12/2004 09:51,07/12/2026 09:51
 8ff7a72c-4ec4-429c-a2c7-30af0992add9,elegant.luxury,expiring,,,high,low,7,Squarespace Domains II LLC,10/01/2022 03:41,10/01/2027 23:59
 f5af3fc7-b5b6-4f90-8717-975dccf34c3f,cleansed.it,expiring,,,high,low,8,,14/01/2023 14:07,23/12/2026 00:00
 c81c8b4a-f347-47fa-86d1-68e8adcb84d9,audiovisual.biz,expiring,,,high,low,11,Dynadot Inc,16/12/2018 02:21,16/12/2026 02:21
@@ -258,19 +254,17 @@ ecaff149-8d83-4415-86dd-874f1fc63e90,shoe.vc,expiring,,,high,low,4,GrepApps Mand
 53cf88f1-e39a-4179-abe3-e306447081ce,seed.clothing,expiring,,,high,medium,4,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,18/12/2024 14:42,18/12/2026 14:42
 ee382f92-7471-47af-97e3-dd0cb0e60411,dna.church,expiring,,,high,low,3,IONOS SE,29/12/2014 10:10,29/12/2026 10:10
 caa10487-8be9-48cb-9ea9-677e2ccb5a8b,rebook.live,expiring,,,high,medium,6,"GoDaddy.com, LLC",19/12/2025 13:40,19/12/2026 13:40
-cfac5bce-77f0-49aa-8686-0bf05a0d1e23,topnotch.buzz,expiring,,,high,low,8,Dynadot Inc,07/12/2025 16:58,07/12/2026 16:58
 fe8100cf-147f-44bf-a56f-928d44345a2c,enrich.site,expiring,,,high,low,6,West263 International Limited,24/12/2025 05:26,24/12/2026 23:59
 a49ec416-eb89-47ef-ab92-c2bdb591c76f,peaceful.one,expiring,,,high,low,8,"GoDaddy.com, LLC",15/12/2020 08:16,15/12/2026 08:16
 64e4faa0-294a-45b0-9a78-735831bfca33,class.nexus,expiring,,,high,medium,5,"CloudFlare, Inc.",15/12/2025 03:09,15/12/2026 03:09
 5c629408-9dd3-4c4b-aeae-6065dbd154b3,attorney.support,expiring,,,high,low,8,"HOSTINGER operations, UAB",15/01/2026 08:35,15/01/2027 08:35
 336f089a-46d7-4b00-941b-45ce3ac83754,concrete.help,expiring,,,high,low,8,Gname.com Pte. Ltd.,24/12/2025 22:49,24/12/2026 23:59
-5862313a-4af3-47eb-bbcd-cea0bc7542d5,overtime.gmbh,expiring,,,high,low,8,InterNetX GmbH,07/12/2025 17:06,07/12/2026 17:06
 6b262b07-b125-448a-aeb9-41ee3594ba90,fuzzy.agency,expiring,,,high,low,5,"Sav.com, LLC - 14",16/01/2026 15:15,16/01/2027 15:15
 3e28212a-c057-482e-8079-7e705c73f2fb,demure.org,expiring,,,high,low,6,"GoDaddy.com, LLC",11/01/2021 14:30,11/01/2027 14:30
 8b2493df-a247-4777-afdc-260938bd9f17,best.ooo,expiring,,,high,medium,4,Porkbun LLC,08/01/2017 09:03,08/01/2027 23:59
 b121959f-5b36-42e2-aaa7-5d7247fd50c3,subroot.club,expiring,,,high,low,7,Squarespace Domains II LLC,09/01/2020 06:07,09/01/2027 06:07
 3586ec38-04ef-44a4-b1b0-b5200c7ae04e,results.media,expiring,,,high,medium,7,"Chengdu West Dimension Digital Technology Co., Ltd.",11/12/2019 02:26,11/12/2026 02:26
-4df77ed1-85c6-4100-923c-3d28d350ac8c,yoga.surf,expiring,,,high,medium,4,"GoDaddy.com, LLC",07/12/2022 11:29,07/12/2026 11:29
+00229470-e7be-43fd-a35b-5ecb2d5dc4f9,agentic.forex,expiring,,,high,medium,7,"Cloudflare, Inc",08/01/2025 07:54,08/01/2027 07:54
 f9d036d1-3401-418d-a60f-69460bca061f,spreading.tech,expiring,,,high,low,9,"Xiamen ChinaSource Internet Service Co., Ltd",09/01/2026 07:20,09/01/2027 23:59
 77dc62ab-2f7f-4d10-a612-8f6d5abe5af8,dot.financial,expiring,,,high,high,3,"Spaceship, Inc.",15/01/2021 20:50,15/01/2027 20:50
 8710c5a2-982c-437c-a464-907a8288c663,hush.id,expiring,,,high,medium,4,PANDI Registrar,30/12/2023 15:19,30/12/2026 23:59
@@ -288,7 +282,7 @@ aedd166f-c1e1-4cb4-a137-36457ca95dd5,outside.legal,expiring,,,high,medium,7,Squa
 bcc7214f-93a2-4bc8-95dd-53b710cfb948,mowing.sucks,expiring,,,high,low,6,"GoDaddy.com, LLC",06/01/2025 12:00,06/01/2027 12:00
 62e2ded4-fc09-451f-a42e-c12cc52431a3,hyperbase.biz,expiring,,,high,low,9,"Ascio Technologies, Inc. Danmark - Filial af Ascio technologies, Inc. USA",01/01/2019 20:07,01/01/2027 20:07
 6bbb6f23-8cb3-4564-97b6-da7488b9b2a8,coherence.marketing,expiring,,,high,low,9,"Cloudflare, Inc",08/01/2026 19:35,08/01/2027 19:35
-669f0295-1d14-4163-98c9-78e09a5506db,yonder.tech,expiring,,,high,low,6,Squarespace Domains LLC,06/01/2021 08:30,06/01/2027 23:59
+669f0295-1d14-4163-98c9-78e09a5506db,yonder.tech,expiring,,,high,medium,6,Squarespace Domains LLC,06/01/2021 08:30,06/01/2027 23:59
 24d9fd13-8b13-4dbe-868d-229c69613bec,moral.mobi,expiring,,,high,low,5,"Soluciones Corporativas IP, SL",15/01/2019 13:28,15/01/2027 13:28
 887c5749-45a1-47f4-bed5-01ef1215e819,consultant.properties,expiring,,,high,low,10,"GoDaddy.com, LLC",19/12/2020 09:28,19/12/2026 09:28
 9559374f-fab5-49c1-8983-a5620307be08,skin.now,expiring,,,high,medium,4,"Spaceship, Inc.",06/01/2025 23:15,06/01/2027 23:15
@@ -296,7 +290,6 @@ d6f508e5-47f8-4971-b273-1b1851a4ca8b,screwdrivers.com,expiring,,,high,low,12,"Go
 9b10ad59-4395-4b7e-937d-812d8a6f0b8e,fixate.click,expiring,,,high,low,6,"Dynadot, LLC",26/12/2025 07:33,26/12/2026 07:33
 c2bbaeea-51d9-44a8-a09a-ceb31934406f,sacrificial.store,expiring,,,high,low,11,Tucows Domains Inc.,17/01/2024 01:38,17/01/2027 23:59
 159c64a8-8975-4e01-bd69-d453654eabff,protection.bz,expiring,,,high,low,10,University Management Limited,28/12/2004 10:52,28/12/2026 10:52
-cba8a0cc-4f25-45f3-bc5a-152805cece8f,notify.cool,expiring,,,high,low,6,"DNSPod, Inc.",07/12/2022 06:20,07/12/2026 06:20
 1d957240-abbb-441d-a110-1272ff3380f4,gathered.io,expiring,,,high,low,8,"GoDaddy.com, LLC",21/12/2018 09:23,21/12/2026 09:23
 d2d03302-9e31-4242-94b4-0f91d740f93a,prater.club,expiring,,,high,low,6,InternetX GmbH,09/12/2014 12:04,08/12/2026 23:59
 4904aa24-7448-4cc7-add2-dc9de7b358c2,bookmark.agency,expiring,,,high,low,8,"Sav.com, LLC",31/12/2025 16:36,31/12/2026 16:36
@@ -323,6 +316,7 @@ f82827b8-4f30-4060-8667-abf6d47a38db,viewer.tv,expiring,,,high,low,6,"Spaceship,
 2bf289f6-68c5-4466-b712-dbbd4b57e9f5,attitude.one,expiring,,,high,low,8,Dynadot Inc,08/01/2021 16:44,08/01/2027 16:44
 fe7ed7a2-0526-4a3f-a414-ae2e4aef23aa,ecog.me,expiring,,,high,low,4,Key-Systems GmbH,09/01/2023 03:41,09/01/2027 03:41
 96405cd9-dcbe-4721-a255-8cc45d9a795a,sry.it,expiring,,,high,low,3,,11/01/2005 00:00,11/01/2027 00:00
+21fd2c2e-f67f-427a-a374-190fe17d6d3c,valent.mx,expiring,,,high,low,6,"AKKY ONLINE SOLUTIONS, S.A. DE C.V.",18/01/2013 00:00,18/01/2027 00:00
 f45754a8-5e6b-4101-a460-c2aae03792db,fear.coach,expiring,,,high,low,4,Porkbun LLC,10/01/2019 11:38,10/01/2027 11:38
 e693dbe4-0f25-44c9-9d94-ad331a049d6f,speculate.world,expiring,,,high,low,9,"URL Solutions, Inc.",03/01/2019 19:55,03/01/2027 19:55
 796e3320-7c08-4f2b-bac3-93dbe7874993,velocity.services,expiring,,,high,low,8,IONOS SE,13/12/2020 03:34,13/12/2026 03:34
@@ -344,10 +338,9 @@ e47ab5a4-e355-488f-87c3-4729c0e6a654,joseph.taxi,expiring,,,high,low,6,"NameChea
 b66afe1d-f241-49a7-94fa-870b0a3abc53,mimic.to,expiring,,,high,medium,5,"Spaceship, Inc.",07/01/2025 15:00,07/01/2027 15:00
 e3e2b4a5-1e7d-42e3-b2b5-64c232efb483,immortal.gold,expiring,,,high,medium,8,"Xiamen ChinaSource Internet Service Co., Ltd",23/12/2021 13:15,23/12/2026 13:15
 cbfad9e6-a0be-4d94-a85c-576525155f06,frozen.sale,expiring,,,high,low,6,"GoDaddy.com, LLC",09/01/2016 04:51,09/01/2027 04:51
-f0cac8a1-53d2-4021-8337-5d9371c8ba75,agentic.claims,expiring,,,high,high,7,Squarespace Domains II LLC,22/12/2024 08:16,22/12/2026 08:16
+f0cac8a1-53d2-4021-8337-5d9371c8ba75,agentic.claims,expiring,,,high,medium,7,Squarespace Domains II LLC,22/12/2024 08:16,22/12/2026 08:16
 415d9f4d-e453-4190-bf1e-af0998a1650e,interior.haus,expiring,,,high,low,8,IONOS SE,30/12/2024 19:19,30/12/2026 19:19
 4a158265-25e3-497d-8bea-c96ee490417c,individual.watch,expiring,,,high,low,10,"Key-Systems, LLC",15/12/2014 11:35,15/12/2026 11:35
-1bc05636-30c3-4f7f-9ac5-9d96a3dd5179,postbox.world,expiring,,,high,medium,8,"Sav.com, LLC - 34",07/12/2025 15:15,07/12/2026 15:15
 859d3960-a19e-4bcd-b441-b435ff6fb8e8,arteria.online,expiring,,,high,low,7,"GoDaddy.com, LLC",21/12/2025 15:37,21/12/2026 23:59
 151ceb05-9e22-4f84-bd86-962d4650da50,oil.ninja,expiring,,,high,low,3,"GoDaddy.com, LLC",05/01/2026 18:44,05/01/2027 18:44
 69ad58a1-6a84-44fb-b7f1-459fd92ac534,comfortable.solutions,expiring,,,high,low,11,IONOS SE,09/01/2026 22:26,09/01/2027 22:26
@@ -356,7 +349,7 @@ b5da39b6-bd6f-4bbc-a56e-4b1ef1942745,gauge.dev,expiring,,,high,low,5,"GoDaddy.co
 a44d38c2-794f-4d68-8c72-07794d81f36d,metabolism.info,expiring,,,high,medium,10,OVH SAS,11/12/2025 04:01,11/12/2026 04:01
 c280a41f-f9ac-4383-98de-5ba9ab633cc2,included.sbs,expiring,,,high,low,8,"NameSilo, LLC",20/12/2025 02:32,20/12/2026 23:59
 112ff889-237a-4456-9fd7-ee748771f1af,tomorrow.financial,expiring,,,high,medium,8,"NameCheap, Inc.",09/12/2025 00:35,09/12/2026 00:35
-de38f408-da65-4524-86c2-a47456ff1edc,upstream.world,expiring,,,high,low,8,"Sav.com, LLC - 31",15/12/2025 15:15,15/12/2026 15:15
+de38f408-da65-4524-86c2-a47456ff1edc,upstream.world,expiring,,,high,medium,8,"Sav.com, LLC - 31",15/12/2025 15:15,15/12/2026 15:15
 d2a887f7-965f-4f49-b23d-c931f6addcfa,cerebral.live,expiring,,,high,low,8,"Sav.com, LLC",23/12/2025 19:38,23/12/2026 19:38
 bba18c38-5189-4b72-8ab8-831781694836,pearl.srl,expiring,,,high,high,5,OVH SAS,28/12/2016 18:32,28/12/2026 18:32
 d8375735-4afa-48b6-b23c-9cc275c7ec9c,knife.me,expiring,,,high,low,5,"GoDaddy.com, LLC",17/12/2017 01:06,17/12/2026 01:06
@@ -369,8 +362,6 @@ f8de688a-6712-4b86-8e4b-6947ef177817,eastern.beauty,expiring,,,high,low,7,"Xiame
 e57e9834-1d0c-490c-a3d1-22ca26fa89dd,autograph.network,expiring,,,high,medium,9,"Sav.com, LLC - 8",25/12/2025 15:15,25/12/2026 15:15
 6d04f235-26c5-4be7-a715-30fc6e6b5517,imprint.wiki,expiring,,,high,medium,7,"NameCheap, Inc.",05/01/2026 19:56,05/01/2027 19:56
 80f48685-9154-4218-91f4-efa36a67f3ed,customers.email,expiring,,,high,low,9,Vautron Rechenzentrum AG,16/12/2025 23:19,16/12/2026 23:19
-6e8a412f-5952-4375-9cd2-fde7fb768bd6,hated.com,expiring,,,high,low,5,Rabbitsfoot.com LLC d/b/a Oxygen.nyc,07/12/1999 05:13,07/12/2026 05:13
-96ae6bcc-2a7b-4097-b9ce-f350a0e0e089,broad.digital,expiring,,,high,low,5,"GoDaddy.com, LLC",07/12/2017 19:36,07/12/2026 19:36
 168ff9ad-8027-492d-800e-3f7ed99fc27e,robot.email,expiring,,,high,medium,5,"DNSPod, Inc.",10/01/2021 08:14,10/01/2027 08:14
 5e958996-6f68-4b27-bde1-78365fd93915,politics.io,expiring,,,high,low,8,Dynadot Inc,19/01/2016 00:30,19/01/2027 00:30
 6cffd4dd-ec2c-4bc8-8f3d-e6e5eb637978,experiment.work,expiring,,,high,low,10,Squarespace Domains II LLC,14/01/2026 20:34,14/01/2027 20:34
@@ -385,17 +376,16 @@ fd03f9a2-e1e2-441e-9702-a1c6813ad0f9,perfect.tech,expiring,,,high,medium,7,"GoDa
 bb3122a3-ef3f-408f-9c67-c6c8be5db407,bsg.llc,expiring,,,high,low,3,Squarespace Domains II LLC,08/01/2023 17:13,08/01/2027 17:13
 bd782280-d4a2-4eb0-857d-0da4d17c252e,dream.wedding,expiring,,,high,medium,5,INWX GmbH,16/01/2019 13:40,16/01/2027 13:40
 553d0935-698a-4065-8a53-77632ccc8cb7,wintry.org,expiring,,,high,low,6,DropCatch.com 1008 LLC,26/12/2025 15:15,26/12/2026 15:15
-38b23a3d-5e3d-4c73-b6bd-5742df70e246,brc.boats,expiring,,,high,low,3,Squarespace Domains II LLC,19/12/2021 03:19,19/12/2026 23:59
 d6b82bb0-a729-4007-b7bf-c722fdb8c5cd,craftmaster.xyz,expiring,,,high,low,11,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),12/12/2025 16:19,12/12/2026 23:59
 d7cdd693-1912-432f-a3b9-7608e81f6011,omit.id,expiring,,,high,low,4,PANDI Registrar,30/12/2023 15:19,30/12/2026 23:59
 a8130f06-28ec-48f2-9767-48364e67d186,crypto.osaka,expiring,,,high,high,6,1API GmbH,21/12/2017 14:22,21/12/2026 14:22
+adb0421c-9531-4e6b-b60b-eeeaa651f0a7,longhead.com,expiring,,,high,low,8,"GoDaddy.com, LLC",18/12/1999 02:41,18/12/2026 02:41
 cab90752-0cc4-4652-b91b-dce8447f01a9,code.stream,expiring,,,high,high,4,"Spaceship, Inc.",09/01/2022 00:36,09/01/2027 00:36
 61b9fc16-e0d3-4842-89a0-163bc832de2c,usual.cc,expiring,,,high,low,5,"eName Technology Co., Ltd.",29/12/2015 03:32,29/12/2026 03:32
 497d2a95-b033-4050-a1c0-dc72e79ed0ec,copilot.cv,expiring,,,high,low,8,Porkbun,28/12/2025 15:15,28/12/2026 15:15
 5cd0889a-c531-4b85-9ac6-22993426bd16,worker.world,expiring,,,high,medium,6,Cronon GmbH,14/01/2015 16:00,14/01/2027 16:00
 d361293e-f5e6-49c0-a792-fa496f2bdbdd,accountability.to,expiring,,,high,low,14,NAMECHEAP,13/01/2023 06:36,13/01/2027 06:36
 5330b2e4-e9fb-4ef3-b4bb-88089e34f234,ibs.name,expiring,,,high,low,3,Vautron Rechenzentrum AG,15/01/2004 07:32,15/01/2027 07:32
-c8075175-8a93-4990-916b-eb7718fb4c19,get.apartments,expiring,,,high,medium,3,"Cloudflare, Inc",31/12/2025 19:00,31/12/2026 19:00
 178687cf-0dc1-4675-93a5-8d85c5bc7371,lunar.quest,expiring,,,high,medium,5,"Spaceship, Inc.",10/12/2025 14:36,10/12/2026 23:59
 df661284-b08f-4ef7-9a7e-a19297f85f36,heavenly.yoga,expiring,,,high,low,8,"GoDaddy.com, LLC",12/01/2020 13:58,12/01/2027 13:58
 3a83f16e-2b88-4d33-a795-9cfda4a7e9bc,mook.io,expiring,,,high,medium,4,"Spaceship, Inc.",10/12/2019 14:31,10/12/2026 14:31
@@ -514,11 +504,10 @@ f733ec4f-a2ea-4904-90db-70bf054c8358,posh.direct,expiring,,,high,medium,4,Dynado
 67a26440-cde9-4841-bbbe-8d81dd2e5167,worksite.run,expiring,,,high,low,8,1API GmbH,19/01/2022 03:47,19/01/2027 03:47
 848010db-45f6-4702-9aa1-28dc2658bde2,isle.team,expiring,,,high,low,4,Tucows Domains Inc.,08/01/2020 17:08,08/01/2027 17:08
 5ec02944-a8ea-420a-bdfb-ea38d93c60a3,automated.sbs,expiring,,,high,low,9,"NameCheap, Inc.",24/12/2025 15:45,24/12/2026 23:59
-24f869df-a83e-4cde-aaaa-52cf6fd273e4,cashpoint.id,expiring,,,high,low,9,PT Digital Registra Indonesia,07/12/2025 14:23,07/12/2026 23:59
 bc178811-3594-453d-bdee-ac05c9fb32b3,oxygen.beauty,expiring,,,high,medium,6,"Spaceship, Inc.",29/12/2024 11:01,29/12/2026 23:59
 1ded1b52-3df0-4f68-aa02-e5e010ab5893,apply.lat,expiring,,,high,medium,5,NETIM SAS,19/12/2024 05:54,19/12/2026 23:59
 66a66aab-e7c3-4522-92ee-990e374e4283,better.contact,expiring,,,high,high,6,"Spaceship, Inc.",09/12/2020 23:11,09/12/2026 23:11
-67e08d14-e30b-4847-9def-2dda18fd8334,agentic.loan,expiring,,,high,high,7,Dynadot Inc,17/12/2024 01:50,17/12/2026 01:50
+67e08d14-e30b-4847-9def-2dda18fd8334,agentic.loan,expiring,,,high,medium,7,Dynadot Inc,17/12/2024 01:50,17/12/2026 01:50
 ece77bc6-60c6-4d56-9082-d94ed24b43a4,paranoid.world,expiring,,,high,medium,8,"Sav.com, LLC - 22",20/12/2025 15:15,20/12/2026 15:15
 8819ca34-c589-400e-82d0-1363dbd2bf4b,pratt.io,expiring,,,high,low,5,1API GmbH,12/01/2012 18:42,12/01/2027 18:42
 2836db10-7dd6-44ac-b727-ab9a9a24e18e,laugh.today,expiring,,,high,low,5,"DNSPod, Inc.",05/01/2021 23:47,05/01/2027 23:47
@@ -528,7 +517,7 @@ a85bd3e6-26d5-4447-b16e-9dae3bb74137,allometric.tech,expiring,,,high,low,10,"Nam
 a568cb3a-8769-4221-8e1c-4340edc10e66,cot.bar,expiring,,,high,low,3,GoDaddy,01/01/2026 23:10,01/01/2027 23:10
 0c3e08f4-0207-43b2-bd38-3e4d91c1c684,rare.photos,expiring,,,high,medium,4,"GoDaddy.com, LLC",01/01/2022 20:02,01/01/2027 20:02
 da914d6f-7cbc-4fdc-b45e-7c2c9654e56e,location.team,expiring,,,high,low,8,Squarespace Domains II LLC,16/01/2020 18:25,16/01/2027 18:25
-0091103f-b35d-495f-97be-c8f21e149496,agency.lifestyle,expiring,,,high,low,6,"Spaceship, Inc.",07/12/2025 19:40,07/12/2026 19:40
+7f791b43-6f74-4972-a7fb-b712b525810f,yed.cc,expiring,,,high,low,3,"Chengdu West Dimension Digital Technology Co., Ltd.",12/01/2011 07:24,12/01/2027 07:24
 b930c21c-91b2-45c9-b5a9-5fcc6c0445f5,inu.university,expiring,,,high,medium,3,"Key-Systems, LLC",13/12/2022 19:56,13/12/2026 19:56
 8df53ebd-4ee1-429a-9f16-1ce4eca5cff1,telethon.club,expiring,,,high,low,8,Nameshield SAS,14/01/2018 22:10,14/01/2027 22:10
 d31fae65-fa5b-4c54-acad-d9a7be02f4a8,nish.email,expiring,,,high,low,4,Squarespace Domains II LLC,09/01/2016 17:13,09/01/2027 17:13
@@ -577,6 +566,7 @@ b29683b5-c339-42a7-80ab-8c799f62eacd,reviewing.uk,expiring,,,high,low,9,UK Inter
 6cbc7f24-f6fc-45a4-8def-d68d4eb9e8b5,stroma.xyz,expiring,,,high,low,6,"NameCheap, Inc.",31/12/2020 11:40,31/12/2026 23:59
 9d6c446a-afb4-4673-b0f7-93ba96bc975f,chrome.how,expiring,,,high,high,6,MarkMonitor Inc.,12/01/2015 16:15,12/01/2027 16:15
 7631f1a0-4223-4be6-9b49-2568d11092ad,cover.now,expiring,,,high,medium,5,Dynadot Inc,07/01/2025 18:18,07/01/2027 18:18
+926be309-3c4f-41ad-a4c8-eda80c8dcf3f,especial.site,expiring,,,high,low,8,"HOSTINGER operations, UAB",22/12/2025 21:30,22/12/2026 23:59
 615a11ac-864e-43fe-bea6-edeabc4fc766,actively.ca,expiring,,,high,low,8,"Go Daddy Domains Canada, Inc",20/01/2026 02:08,20/01/2027 02:08
 2922fc09-103c-4d7d-93ac-4dd4130b1204,student.services,expiring,,,high,low,7,"Key-Systems, LLC",31/12/2019 18:45,31/12/2026 18:45
 e36fba6b-5347-4a9a-9fd0-0ce22dc57935,there.life,expiring,,,high,low,5,"Sav.com, LLC - 43",11/01/2026 15:16,11/01/2027 15:16
@@ -634,9 +624,10 @@ d2f655fb-9b00-4631-9d65-dff0843014cd,profiles.email,expiring,,,high,low,8,Square
 e8cf1701-69ee-483b-8a84-5c55c17cf07f,qualitative.services,expiring,,,high,low,11,"NameCheap, Inc.",07/01/2025 20:10,07/01/2027 20:10
 c2ce479f-2952-4b84-9764-211f3a9ea4fd,set.one,expiring,,,high,medium,3,"GoDaddy.com, LLC",16/12/2021 20:09,16/12/2026 20:09
 99577a54-e767-4aa8-b108-5bfd83a168e9,obs.bot,expiring,,,high,medium,3,"EnCirca, Inc.",08/12/2023 12:14,08/12/2026 12:14
+98a75cda-2620-4e70-a714-21f6c7c9dced,mindfully.uk,expiring,,,high,low,9,damon iddins t/a Nomad Domains,20/01/2020 01:30,20/01/2027 01:30
 19e5eaec-3d53-437c-b88e-b1dcc76e0e96,jump.immo,expiring,,,high,medium,4,OVH SAS,13/12/2014 11:21,13/12/2026 11:21
 45fe8058-d027-4662-9e3e-3f9f1b04d8a2,thriving.training,expiring,,,high,medium,8,"GoDaddy.com, LLC",19/12/2018 14:48,19/12/2026 14:48
-d5da21f0-4b23-4c98-8a70-f2422ed2cf43,savvy.shopping,expiring,,,high,low,5,"Global Domains International, Inc. DBA DomainCostClub.com",26/12/2024 15:16,26/12/2026 15:16
+d5da21f0-4b23-4c98-8a70-f2422ed2cf43,savvy.shopping,expiring,,,high,medium,5,"Global Domains International, Inc. DBA DomainCostClub.com",26/12/2024 15:16,26/12/2026 15:16
 76843111-53aa-44c9-a1a8-d045816e54e0,stone.repair,expiring,,,high,high,5,IONOS SE,15/12/2024 21:02,15/12/2026 21:02
 67a3af38-1dc2-46a7-aadb-b87e73c7fc8c,jacks.bingo,expiring,,,high,low,5,Hosting Concepts B.V. d/b/a Registrar.eu,22/12/2022 09:57,22/12/2026 09:57
 0ded8240-e771-48d5-9f94-4a4f587e655e,crisscross.ink,expiring,,,high,low,10,Squarespace Domains II LLC,21/12/2023 22:51,21/12/2026 22:51
@@ -648,7 +639,6 @@ d5da21f0-4b23-4c98-8a70-f2422ed2cf43,savvy.shopping,expiring,,,high,low,5,"Globa
 2dba9e7d-c5ec-415c-8642-e59af89d95cf,depression.plus,expiring,,,high,low,10,Dynadot Inc,04/01/2026 13:17,04/01/2027 13:17
 b6c1ca6f-3111-42c5-8352-896e08663846,dear.quest,expiring,,,high,low,4,"GoDaddy.com, LLC",18/01/2026 03:00,18/01/2027 23:59
 2dae1163-a38f-4ab1-8f11-95270e229892,future.contact,expiring,,,high,high,6,Porkbun LLC,09/12/2020 16:00,09/12/2026 16:00
-add4767f-f1f8-4906-9716-93c0ddf7d538,dungeon.cards,expiring,,,high,low,7,Porkbun LLC,08/12/2023 14:39,08/12/2026 14:39
 b00b2407-e983-46a5-aa3c-b624f4bc2b23,health.taxi,expiring,,,high,medium,6,"Sav.com, LLC - 36",26/12/2025 15:15,26/12/2026 15:15
 29e24325-7e52-40de-bc2f-6d77648e18e1,vixen.moe,expiring,,,high,low,5,Porkbun,16/01/2025 23:12,16/01/2027 23:12
 79da2626-366c-4ff0-b359-ef543a6222a4,indent.lol,expiring,,,high,low,6,Porkbun LLC,16/12/2025 14:18,16/12/2026 23:59
@@ -663,7 +653,7 @@ fd5cf5dd-f252-4dbb-829d-01f17672793f,commission.chat,expiring,,,high,low,10,Doma
 53a13d38-db68-4c7f-bb4b-0ae84dca1cf3,partner.pro,expiring,,,high,low,7,Epik LLC,09/01/2023 15:15,09/01/2027 15:15
 83b0602f-2913-4e76-bc65-f4dccaf1e7c9,little.cheap,expiring,,,high,low,6,"NameCheap, Inc.",11/01/2024 04:48,11/01/2027 04:48
 8a74b718-8e34-4592-bcf0-5f167889989a,primer.earth,expiring,,,high,medium,6,"GoDaddy.com, LLC",14/01/2020 23:55,14/01/2027 23:55
-886956c8-4799-466b-89c2-2aba98c981dc,granules.us,expiring,,,medium,low,8,"GoDaddy Corporate Domains, LLC",18/01/2011 01:34,17/01/2027 23:59
+886956c8-4799-466b-89c2-2aba98c981dc,granules.us,expiring,,,high,low,8,"GoDaddy Corporate Domains, LLC",18/01/2011 01:34,17/01/2027 23:59
 20ab9d98-08d1-4415-b2bb-407fcea14f3f,dog.group,expiring,,,high,medium,3,Unstoppable Domains Inc,27/12/2019 00:56,27/12/2026 00:56
 fe8a4df8-0126-42e8-b6cf-26711105c881,organization.me,expiring,,,high,low,12,Dynadot Inc,23/12/2017 01:06,23/12/2026 01:06
 e712815c-8ba5-47f6-b5a7-d934666bc543,backups.in,expiring,,,high,low,8,"Spaceship, Inc.",24/12/2023 20:00,24/12/2026 20:00
@@ -691,6 +681,8 @@ b3438b6d-264d-4065-a9c8-878a955e3b18,harper.id,expiring,,,high,low,6,PT Jagat In
 126aaaa7-1afe-4aab-983a-53a94d24fa34,underwriters.us,expiring,,,high,low,12,Squarespace Domains II LLC,04/01/2021 17:48,04/01/2027 17:48
 74fcd8f0-f5e4-4180-b70a-e768ca633036,previse.me,expiring,,,high,low,7,"Name.com, Inc.",15/01/2014 19:41,15/01/2027 19:41
 4e72c95f-eeed-408b-8ce2-aee61af44cbf,idiot.cc,expiring,,,high,low,5,Dynadot Inc,14/01/2024 15:13,14/01/2027 15:13
+fbeded9d-6c9f-4627-bb10-839283486cfa,aerodyne.uk,expiring,,,high,low,8,Docky Company,09/01/2026 16:56,09/01/2027 16:56
+b5cac091-13ae-4e22-9c89-e23641ba10c3,ghosthunter.ca,expiring,,,high,low,11,"Go Daddy Domains Canada, Inc",10/12/2021 03:05,10/12/2026 03:05
 a91bf0ae-3499-40fe-98b2-5254386fb17f,cybersec.london,expiring,,,high,low,8,"Spaceship, Inc.",09/01/2026 13:50,09/01/2027 23:59
 422d2d8c-b86f-4e4e-8080-9486ceeb77c5,biscuit.now,expiring,,,high,low,7,"Spaceship, Inc.",23/12/2025 08:38,23/12/2026 08:38
 1f7c70df-b925-46ef-99ec-92e5c63db03c,helmsman.net,expiring,,,high,low,8,Tucows Domains Inc.,10/01/1999 05:00,10/01/2027 05:00
@@ -699,6 +691,7 @@ a7e3cd03-f7da-4d8c-9d95-9ee295bd36be,boss.school,expiring,,,high,medium,4,"GoDad
 9b85cce4-1966-4e13-bb1a-545356aa5a0f,dog.family,expiring,,,high,medium,3,"NameCheap, Inc.",05/01/2022 15:46,05/01/2027 15:46
 7111e36d-2dd9-431c-a4b0-4ffd2a06ba19,bae.life,expiring,,,high,medium,3,"GoDaddy.com, LLC",18/01/2022 05:58,18/01/2027 05:58
 a7e80714-f397-465c-a695-a8a536806e58,clavier.to,expiring,,,high,low,7,"Spaceship, Inc.",26/12/2025 07:45,26/12/2026 07:45
+31f15aad-b5da-45bf-b018-0996966b7d22,hypertask.site,expiring,,,high,low,9,"HOSTINGER operations, UAB",22/12/2025 09:10,22/12/2026 23:59
 5e82d1dc-90b3-4277-a694-4d2c3cb1675b,adolescent.top,expiring,,,high,low,10,Dynadot LLC,08/01/2026 11:50,08/01/2027 11:50
 d2166aad-5341-4fe5-8226-0c17df9ffb8c,any.casino,expiring,,,high,medium,3,Dynadot Inc,08/01/2026 11:37,08/01/2027 11:37
 62b755d6-265b-4fa9-94ae-c6062d61a80b,implied.in,expiring,,,high,low,7,Tucows Domains Inc.,10/01/2026 10:51,10/01/2027 10:51
@@ -714,8 +707,6 @@ ee7de527-582a-4689-84cf-2cdbf80a9641,based.today,expiring,,,high,medium,5,"GoDad
 382885e8-06ad-40b2-b2a9-b4ad555f258f,reminder.website,expiring,,,high,low,8,Key-Systems LLC,11/12/2015 20:39,11/12/2026 23:59
 5ea8c451-408b-4ca5-831a-c654a0fbc4b2,covid.diet,expiring,,,high,low,5,Variomedia AG,18/01/2021 16:46,18/01/2027 23:59
 58d89b81-0300-499b-93fe-b67f3e83ea40,succeed.fyi,expiring,,,high,low,7,"Cloudflare, Inc",12/12/2025 08:38,12/12/2026 08:38
-93d3355e-094f-4106-8bdb-13d83bee7ac2,your.contact,expiring,,,high,medium,4,"Name.com, Inc.",07/12/2020 17:27,07/12/2026 17:27
-d52fb1bd-ec62-42a6-8a21-2f14e550d1e7,meeting.science,expiring,,,high,medium,7,"GoDaddy.com, LLC",08/12/2016 13:58,07/12/2026 23:59
 a9792742-003a-492a-a680-0593e7760bcd,pass.travel,expiring,,,high,medium,4,Dynadot Inc,03/01/2026 17:04,03/01/2027 17:04
 a2eed4ae-ef61-444c-98f6-0b927e5f493c,sidecar.it,expiring,,,high,medium,7,,10/03/2000 00:00,09/01/2027 00:00
 ab39a815-9ad2-4785-8e20-78a05d1b1e05,opal.bot,expiring,,,high,medium,4,Porkbun LLC,14/01/2021 16:36,14/01/2027 16:36
@@ -729,7 +720,6 @@ efcadc0b-59db-4ef0-8811-5b2453d0b5b2,ripe.codes,expiring,,,high,medium,4,"GoDadd
 e082c323-1fd6-44b3-9e44-40584264fbc1,resolved.health,expiring,,,high,low,8,"GoDaddy.com, LLC",04/01/2026 17:21,04/01/2027 17:21
 c3c67548-9d71-40ac-b454-77b8efbc81ec,recovery.boston,expiring,,,high,medium,8,"GoDaddy.com, LLC",16/12/2023 02:13,16/12/2026 02:13
 e0aac9ef-cf79-44a9-88d9-770a833dc520,part.fund,expiring,,,high,low,4,"GoDaddy.com, LLC",10/12/2019 23:23,10/12/2026 23:23
-62c51466-da2e-4c25-b372-fe6a4a08610c,east.exchange,expiring,,,high,medium,4,"GoDaddy.com, LLC",07/12/2025 12:58,07/12/2026 12:58
 4e6f494a-6b99-4652-ab55-49a9c4d25563,risk.fans,expiring,,,high,medium,4,"Name.com, Inc.",10/01/2021 01:10,10/01/2027 23:59
 ad01d63e-1ca8-4e3e-a05c-3c3eb56afbe9,vanadium.work,expiring,,,high,low,8,"Cloudflare, Inc.",10/01/2026 14:39,10/01/2027 14:39
 b8d9a05c-d9bb-4cb8-96f2-a0d24de06446,atmosphere.cloud,expiring,,,high,low,10,"XIAMEN CHINASOURCE INTERNET SERVICE CO., LTD.",22/12/2024 04:00,22/12/2026 04:00
@@ -773,16 +763,15 @@ c5abe0e3-5338-46f0-af9b-2fa574aff8bb,pat.quest,expiring,,,high,low,3,united-doma
 87f9f4c9-b34c-430e-92ee-9b1c4ba50238,saule.co,expiring,,,high,low,5,Sav.com LLC,14/12/2025 17:01,14/12/2026 23:59
 d68ab574-f8dc-42e8-b932-db06691a3ccc,grapeseed.world,expiring,,,high,low,9,Whois Corp.,05/01/2018 02:21,05/01/2027 02:21
 edd6bdae-fe9e-4a69-b1ff-12c33cc5e336,average.pub,expiring,,,high,low,7,"Name.com, Inc.",11/01/2022 02:28,11/01/2027 02:28
-df5634c8-7f4e-4c0c-88ab-2e1ba2030c02,reshipment.xyz,expiring,,,high,low,10,"Spaceship, Inc.",07/12/2025 08:23,07/12/2026 23:59
 06e0633a-eb10-4c66-a280-80a88e23fd97,engineering.win,expiring,,,high,medium,11,Porkbun,12/12/2024 12:42,12/12/2026 12:42
 b4cb69b1-79c8-45fd-93ce-5e20721633be,retro.services,expiring,,,high,medium,5,"GoDaddy.com, LLC",11/01/2026 23:05,11/01/2027 23:05
-b623908d-7d61-4475-80d7-08cb71e7a23d,dealmaker.digital,expiring,,,high,medium,9,"Sav.com, LLC",07/12/2025 19:38,07/12/2026 19:38
 8ae6fbbb-da26-425e-a0b8-89d1a6ce2eac,bunny.partners,expiring,,,high,high,5,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,17/01/2026 15:15,17/01/2027 15:15
 8e897404-e5ca-4f9d-9dc2-4b9ae54a1776,pigeons.com,expiring,,,high,low,7,"GoDaddy.com, LLC",07/01/1999 05:00,07/01/2027 05:00
 d284b29a-5334-45c0-98d3-1fc7e899d973,the.travel,expiring,,,high,medium,3,Dynadot Inc,27/12/2022 15:15,27/12/2026 15:15
 9047e05d-1366-4ae9-960d-e29ade63f402,pure.online,expiring,,,high,medium,4,"GoDaddy.com, LLC",11/12/2018 22:30,11/12/2026 23:59
 13ba153b-b351-495b-a50c-9c37fe7c6688,bodger.xyz,expiring,,,high,low,6,"NameCheap, Inc.",12/12/2024 19:53,12/12/2026 23:59
 713c6e60-06a5-4848-b903-565fa4fbcb1f,exotic.paris,expiring,,,high,low,6,OVH,18/01/2024 15:07,18/01/2027 15:07
+118062b2-7ddb-4ef3-ab8d-8922e056ef28,remortgage.ca,expiring,,,high,low,10,Namespro Solutions Inc.,20/01/2001 22:01,20/01/2027 05:00
 b4963007-37f5-4073-b708-b5fbc3783392,gram.blog,expiring,,,high,medium,4,"Porkbun, LLC",11/01/2026 19:32,11/01/2027 19:32
 cb4f4dae-2f59-4af6-8f6a-bd2ea2cdd1c4,factor.nyc,expiring,,,high,low,6,"NameCheap, Inc.",05/01/2026 02:33,05/01/2027 02:33
 e91e7125-4902-4fa0-affe-d47b7d0930c3,ribbon.money,expiring,,,high,low,6,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,17/01/2026 15:16,17/01/2027 15:16
@@ -803,7 +792,6 @@ d067730a-df08-420a-8044-71affbef6e5e,ardent.haus,expiring,,,high,low,6,Squarespa
 60127734-8bbf-4117-b410-87d6d2c2f699,retail.dog,expiring,,,high,medium,6,"GoDaddy.com, LLC",17/01/2020 17:48,17/01/2027 17:48
 10770660-21f3-4c7b-94c3-163f710032db,pacific.show,expiring,,,high,low,7,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,18/12/2024 14:31,18/12/2026 14:31
 32d7fc1f-cc50-4ea3-a882-c8f157876036,fatten.xyz,expiring,,,high,low,6,"GMO Internet Group, Inc. d/b/a Onamae.com",11/12/2025 21:26,11/12/2026 23:59
-d1d08fed-cdb8-4cfd-abe9-049cee0b0ac6,quantum.cheap,expiring,,,high,high,7,"GoDaddy.com, LLC",07/12/2021 13:46,07/12/2026 13:46
 f710277e-50d7-4431-b1a2-89062787717f,nation.media,expiring,,,high,low,6,"Chengdu West Dimension Digital Technology Co., Ltd.",20/12/2018 08:37,20/12/2026 08:37
 b2525fc0-1db1-4f1f-9efa-bf2eab6999a3,corona.org,expiring,,,high,low,6,"GoDaddy.com, LLC",05/01/2000 19:00,05/01/2027 19:00
 d18bdc7a-dcff-48cc-a509-a88bf7d2aea7,quarry.one,expiring,,,high,low,6,Porkbun,28/12/2024 01:41,28/12/2026 01:41
@@ -813,11 +801,9 @@ d18bdc7a-dcff-48cc-a509-a88bf7d2aea7,quarry.one,expiring,,,high,low,6,Porkbun,28
 34037649-fbc3-4061-b6ed-e207be5377ec,metric.boats,expiring,,,high,medium,6,Porkbun LLC,09/12/2025 10:08,09/12/2026 23:59
 85b31a32-9f5e-48e7-879c-71056e13a302,upper.express,expiring,,,high,low,5,"GoDaddy.com, LLC",16/01/2024 17:00,16/01/2027 17:00
 f5e07e04-0f02-43b5-97de-0fe3eadd93c8,treasury.design,expiring,,,high,low,8,Dynadot Inc,19/01/2026 22:03,19/01/2027 22:03
-57384bcc-a78a-4b57-bb56-731152b2a434,estore.top,expiring,,,high,medium,7,Porkbun LLC,09/12/2024 14:39,09/12/2026 14:39
 eea5cf09-a654-4da8-b2e7-856523394e61,utc.cool,expiring,,,high,low,3,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),23/12/2022 11:11,23/12/2026 11:11
 9c7917b9-ed37-4f70-815f-daa8da3367d7,oxygen.one,expiring,,,high,medium,6,"Spaceship, Inc.",15/01/2023 05:30,15/01/2027 05:30
 c5761361-3262-4780-b60d-6e9049aedb74,continuum.blue,expiring,,,high,low,9,Squarespace Domains II LLC,29/12/2022 23:53,29/12/2026 23:53
-1b6c3ab4-69d3-45b6-85b3-24f71d651db9,rank.codes,expiring,,,high,medium,4,"Sav.com, LLC - 11",07/12/2025 15:15,07/12/2026 15:15
 725b52dc-f45c-4de7-8c94-0fee973970f0,ucp.site,expiring,,,high,medium,3,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),13/01/2026 09:42,13/01/2027 23:59
 66146a96-3cf3-4efa-bbe5-bccb8069cf0c,just.cloud,expiring,,,high,medium,4,Variomedia AG,18/12/2025 12:47,18/12/2026 12:47
 39349150-8326-46b1-9ee2-8e8692e2c931,ice.hockey,expiring,,,high,medium,3,Ledl.net GmbH & Co KG,10/01/2020 09:45,10/01/2027 09:45
@@ -832,6 +818,7 @@ a569143e-41ed-47ba-a283-bf0a93c0ee5c,fashion.boston,expiring,,,high,low,7,"Cloud
 4137082c-82c9-462d-9689-00d789ec25b8,unify.black,expiring,,,high,medium,5,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,16/01/2026 15:15,16/01/2027 15:15
 ef68161b-9313-4662-9de2-ce3db9f151b0,orcs.blog,expiring,,,high,low,4,Namecheap,23/12/2025 01:18,23/12/2026 01:18
 6d549def-6e33-4b49-b9bd-03faeae30449,dawn.chat,expiring,,,high,medium,4,"Cloudflare, Inc",26/12/2020 20:45,26/12/2026 20:45
+8de01164-1d72-46a9-a4c2-a9b9d3775d2e,ministrate.app,expiring,,,high,low,10,Squarespace Domains II LLC.,16/01/2023 03:01,16/01/2027 03:01
 8f2abcde-517d-4308-97b4-daccea349b0e,turtles.travel,expiring,,,high,medium,7,"GoDaddy.com, LLC",16/12/2024 17:04,16/12/2026 17:04
 12b86768-af18-4c0e-b49c-6b26fd9bb4e8,jelly.contact,expiring,,,high,low,5,"Cloudflare, Inc",15/12/2025 03:09,15/12/2026 03:09
 4278d906-0ec5-45ab-8350-28f3a8a50666,extrovert.ca,expiring,,,high,low,9,"Go Daddy Domains Canada, Inc",22/12/2023 01:02,22/12/2026 01:02
@@ -845,7 +832,7 @@ b7fdcc23-a7b6-415c-b4da-662414f71585,most.consulting,expiring,,,high,medium,4,In
 7bcf7281-8ca4-4d76-b122-f8dcd17e0066,diggers.dance,expiring,,,high,low,7,Tucows Domains Inc.,08/01/2024 20:54,08/01/2027 20:54
 3e617617-3139-44a9-abba-bd99799b5ef8,heal.town,expiring,,,high,low,4,Domain Science Kutatási Szolgáltató Korlátolt Felelősségű Társaság,16/01/2026 15:15,16/01/2027 15:15
 5b497884-3f60-47c2-b660-18bfeea89229,evensong.to,expiring,,,high,low,8,"Spaceship, Inc.",26/12/2024 08:12,26/12/2026 08:12
-ceab8456-f0d0-46d1-9613-2772dc8d90ed,magpie.live,expiring,,,high,low,6,Squarespace Domains II LLC,09/01/2023 23:16,09/01/2027 23:16
+ceab8456-f0d0-46d1-9613-2772dc8d90ed,magpie.live,expiring,,,high,medium,6,Squarespace Domains II LLC,09/01/2023 23:16,09/01/2027 23:16
 0c67d463-0718-4351-ac0d-1b2853275ae0,bonzo.world,expiring,,,high,medium,5,Squarespace Domains II LLC,27/12/2024 01:15,27/12/2026 01:15
 b2be1f11-3898-4f9d-b58c-8bdafa805f27,houseware.io,expiring,,,high,low,9,"GoDaddy.com, LLC",08/01/2021 20:50,08/01/2027 20:50
 101fb405-080c-49d5-965c-cb8af6e232bb,deck.business,expiring,,,high,medium,4,"GoDaddy.com, LLC",27/12/2020 23:26,27/12/2026 23:26
@@ -861,7 +848,6 @@ aa34432a-124c-4ff9-a00f-cefe843c860d,eulogy.co,expiring,,,high,low,6,InternetX G
 b285ff84-4ed2-45f8-ae89-98da0c05f195,exploit.industries,expiring,,,high,low,7,OVH SAS,24/12/2025 19:59,24/12/2026 19:59
 87294e66-242f-4c71-b25e-186b46338c6f,feeler.it,expiring,,,high,low,6,,13/12/2016 14:25,13/12/2026 00:00
 81346a92-6a89-43c6-9930-336ee0b37080,face.club,expiring,,,high,low,4,"GoDaddy.com, LLC",03/11/2023 21:02,03/01/2027 17:11
-a4f85577-ea80-4902-8105-41dcb9175fb4,atomic.you,expiring,,,high,medium,6,Porkbun LLC,07/12/2025 19:23,07/12/2026 19:23
 cabdaaaa-e359-41e0-91fa-a91252964701,lurk.cc,expiring,,,high,medium,4,Dynadot Inc,14/01/2026 01:23,14/01/2027 01:23
 0254947b-3315-44f4-8258-2e5806ae4c19,venture.zone,expiring,,,high,medium,7,"GoDaddy.com, LLC",14/12/2016 16:24,14/12/2026 16:24
 a9b15623-671d-46b0-9bcd-ee3f0b369abe,talent.college,expiring,,,high,medium,6,"GoDaddy.com, LLC",10/12/2018 02:23,10/12/2026 23:59
@@ -877,7 +863,6 @@ bbce31a3-b0a9-4bb6-bad9-1272c092e8c9,reads.world,expiring,,,high,low,5,"Sav.com,
 9f9a49c4-6fda-4d06-bd7b-5f1527aab044,toymaker.xyz,expiring,,,high,low,8,"GoDaddy.com, LLC",10/12/2020 17:16,10/12/2026 23:59
 da1930fc-050e-4096-a917-07ed42b664f8,vividly.life,expiring,,,high,low,7,"Sav.com, LLC",18/12/2025 20:37,18/12/2026 20:37
 645afff0-9a49-4950-af58-48089c52fc86,model.photography,expiring,,,high,medium,5,"GoDaddy.com, LLC",21/12/2025 15:55,21/12/2026 15:55
-c76f4a72-887f-4847-8f26-589cdb042eba,motel.digital,expiring,,,high,low,5,"Sav.com, LLC - 12",07/12/2025 15:15,07/12/2026 15:15
 7c2b8c5a-cbbc-45df-a0eb-c140146b3460,sundae.dev,expiring,,,high,low,6,"GoDaddy.com, LLC",22/12/2020 02:51,22/12/2026 02:51
 bc83cb70-e713-4b26-a769-84b54a75666d,wired.monster,expiring,,,high,low,5,"NameCheap, Inc.",16/12/2025 05:03,16/12/2026 23:59
 69c92278-43de-46d0-b8de-b512516fc7f4,funds.homes,expiring,,,high,low,5,"GoDaddy.com, LLC",21/12/2024 00:58,21/12/2026 23:59
@@ -895,7 +880,6 @@ e0a7b477-0af7-47b0-8b84-c7523a78c4c4,pyramid.lgbt,expiring,,,high,medium,7,Domai
 6206e0e0-3c33-4a3a-8810-ca180196f39e,mol.dance,expiring,,,high,low,3,"Cloudflare, Inc",29/12/2025 04:22,29/12/2026 04:22
 1e827f11-0e6a-4154-a38e-cb738e5c7188,robotic.network,expiring,,,high,low,7,"GoDaddy.com, LLC",16/01/2015 22:53,16/01/2027 22:53
 317aad67-9fcf-4e59-8733-c39ff2d29632,lulu.it,expiring,,,high,medium,4,,02/01/2025 09:00,02/01/2027 00:00
-ffbf9ecc-84a7-4e6b-b9ee-5285d0f52365,fine.reviews,expiring,,,high,medium,4,"HOSTINGER operations, UAB",07/12/2025 14:32,07/12/2026 14:32
 ac747cca-c196-469b-9c9d-d43ed252f8e5,waterflow.click,expiring,,,high,low,9,"HOSTINGER operations, UAB",13/12/2025 09:33,13/12/2026 09:33
 a45a0cf8-3a50-452c-92f4-0f6d8e358113,incinerator.dev,expiring,,,high,low,11,"Name.com, Inc.",27/12/2025 04:38,27/12/2026 04:38
 4584d5bf-ec39-4e20-bbe0-4472759ee3f8,fire.vip,expiring,,,high,medium,4,"NameCheap, Inc.",13/01/2017 01:55,13/01/2027 01:55
@@ -920,11 +904,11 @@ ff5b2a18-87ae-49cc-9e85-005a89454277,lord.rent,expiring,,,high,low,4,"GoDaddy.co
 23cd552b-fcf8-4b8e-a8e6-2877f14fa6e2,coach.technology,expiring,,,high,medium,5,IONOS SE,29/12/2024 20:48,29/12/2026 20:48
 bbbec98e-ed12-42ef-bf7e-8d7d7461676f,fictive.org,expiring,,,high,low,7,Unstoppable Domains Inc.,13/12/2019 00:39,13/12/2026 00:39
 50981708-1551-48eb-bd68-1fcc1427927b,launching.center,expiring,,,high,low,9,IONOS SE,20/12/2015 21:59,20/12/2026 21:59
-d47e1c40-891d-4e52-ba29-28f17b00c163,capt.to,expiring,,,high,low,4,NAMECHEAP,06/01/2025 21:27,06/01/2027 21:27
 599d9d3c-0c4a-426d-bf03-c248da00ce21,albino.cc,expiring,,,high,low,6,"Cloudflare, Inc.",29/12/2025 17:03,29/12/2026 17:03
 2c54c287-99b6-470e-9259-366aa4d0163b,nya.cafe,expiring,,,high,low,3,Porkbun LLC,28/12/2020 08:12,28/12/2026 08:12
 bb6f9f96-e1fb-4bd1-939e-f6aa199207f3,bats.bio,expiring,,,high,low,4,"NameCheap, Inc.",16/12/2025 18:36,16/12/2026 18:36
 90d3ec98-26c8-48ac-9b4c-72cc5d65c64a,cookie.solutions,expiring,,,high,low,6,Porkbun LLC,27/12/2023 20:26,27/12/2026 20:26
+3d54aba8-2c3b-4d91-8dc3-13f7805059db,everse.it,expiring,,,high,low,6,,27/10/2020 13:37,08/01/2027 00:00
 af3fe610-29df-4b82-ab0a-b1a6051e33cb,hey.group,expiring,,,high,medium,3,"Global Domains International, Inc. DBA DomainCostClub.com",09/01/2026 15:15,09/01/2027 15:15
 7f12cdd5-df4a-452e-a04f-22b424ba1677,backlash.co,expiring,,,high,low,8,"Network Solutions, LLC",12/01/2021 01:00,12/01/2027 23:59
 15c327ca-e5f4-4de3-b5a7-7c71cc1d2637,touch.cx,expiring,,,high,low,5,West263 International Limited,11/01/2025 13:21,11/01/2027 13:21
@@ -934,8 +918,6 @@ ec3eeb9f-2029-4ff2-a9df-dbbff9f575cd,ironmaster.pro,expiring,,,high,low,10,"GoDa
 512357cb-39e4-4710-a924-e5dd9e122c7f,beer.pizza,expiring,,,high,low,4,"GoDaddy.com, LLC",09/01/2015 18:53,09/01/2027 18:53
 7d1ea7b9-81d0-42f5-a9d4-1a93153f32e9,ebooks.network,expiring,,,high,low,6,1API GmbH,10/12/2014 16:30,10/12/2026 16:30
 9f6b3b42-86a3-4d6d-b311-37130c33f5db,play.theater,expiring,,,high,high,4,"Global Domains International, Inc. DBA DomainCostClub.com",17/12/2025 15:15,17/12/2026 15:15
-e1e264f2-2454-44e0-9077-d0201a927914,listed.bio,expiring,,,high,low,6,"NameCheap, Inc.",07/12/2025 19:21,07/12/2026 19:21
-e598973b-d15d-4ed2-9e24-1a68a97100de,continuing.work,expiring,,,high,low,10,"NameSilo, LLC",07/12/2025 15:27,07/12/2026 15:27
 0c84b02b-c720-498e-9d31-f7ed3eca7c36,die.life,expiring,,,high,low,3,Dynadot Inc,16/12/2025 21:45,16/12/2026 21:45
 48ca3e5b-743e-4335-bc3f-a257830184e1,grate.it,expiring,,,high,low,5,,28/12/2006 00:00,28/12/2026 00:00
 a1b41443-31a1-4718-bfb8-44d6c581c06c,stability.earth,expiring,,,high,low,9,"GoDaddy.com, LLC",10/01/2020 17:40,10/01/2027 17:40
@@ -965,7 +947,6 @@ e9f30738-c9a3-4440-9e6d-d2a9005dc4ae,rework.tel,expiring,,,high,low,6,"NameCheap
 6bf76880-122c-4256-9fb1-64762d901278,hit.center,expiring,,,high,medium,3,"Global Domains International, Inc. DBA DomainCostClub.com",12/01/2021 01:46,12/01/2027 01:46
 612c7670-1e4d-42a6-9185-c6c712921ca8,accountability.io,expiring,,,high,low,14,"CSC Corporate Domains, Inc.",30/12/2012 17:37,30/12/2026 17:37
 5979c44f-629d-4411-9983-a51235d72f5a,tiger.cx,expiring,,,high,low,5,West263 International Limited,23/12/2024 02:07,23/12/2026 02:07
-539df1db-c6f3-4e28-9007-8b0dc1f87525,add.global,expiring,,,high,low,3,"GoDaddy.com, LLC",07/12/2021 21:24,07/12/2026 21:24
 268722a3-7f60-4ef5-8119-6cba064fb358,alehouse.io,expiring,,,high,low,8,"NameCheap, Inc.",23/12/2025 16:12,23/12/2026 16:12
 a76f80ae-637e-4a75-950c-49ca23bf934a,jazz.tel,expiring,,,high,low,4,"GoDaddy.com, LLC",09/01/2022 12:42,09/01/2027 12:42
 793c6337-ec1f-4295-bc85-bacaab61109c,climate.land,expiring,,,high,medium,7,Edomains LLC,30/12/2025 15:15,30/12/2026 15:15
@@ -982,6 +963,7 @@ d79a4729-e28b-4c4c-a76c-6426bf059537,identify.blog,expiring,,,high,medium,8,Glob
 9c2ed6d1-e4e8-471b-8060-b2475050bd78,excellent.domains,expiring,,,high,low,9,Dynadot Inc,13/01/2019 14:37,13/01/2027 14:37
 a1dc85ba-56e4-4fa1-a0ef-4994c5186b0d,gull.house,expiring,,,high,low,4,Porkbun LLC,01/01/2025 01:51,01/01/2027 01:51
 960bfaf3-6c9c-4526-972d-61583f6a7520,freely.com,expiring,,,high,low,6,"CSC Corporate Domains, Inc.",28/08/1997 04:00,02/01/2027 04:59
+fc990702-9ff2-47e8-aec8-fd692dd8db24,dumbly.xyz,expiring,,,high,low,6,"GoDaddy.com, LLC",09/12/2025 15:24,09/12/2026 23:59
 cec1f79b-3e6f-406b-b838-aa27e0210a4e,universe.expert,expiring,,,high,medium,8,"Key-Systems, LLC",24/12/2015 10:11,24/12/2026 10:11
 3ba5e525-929a-4b66-a39a-5eb15643bda2,ago.bz,expiring,,,high,low,3,"Ascio Technologies, Inc. Danmark - Filial af Ascio technologies, Inc. USA",19/12/2003 02:54,19/12/2026 02:54
 21c281b3-7534-4682-96de-2d8a5f60c647,smoke.money,expiring,,,high,medium,5,"GoDaddy.com, LLC",14/12/2025 07:16,14/12/2026 07:16
@@ -999,3 +981,21 @@ b872875a-4b95-41bf-9958-b281ed9f3320,camo.energy,expiring,,,high,low,4,"GoDaddy.
 e93c7ce1-605a-49fc-be80-de5cd350f84e,wasd.xyz,expiring,,,high,low,4,OVH sas,08/12/2015 14:44,08/12/2026 23:59
 d0300de8-a183-4163-97fd-44d4a35c91dc,premium.lighting,expiring,,,high,medium,7,"GoDaddy.com, LLC",12/01/2016 15:38,12/01/2027 15:38
 88b7a3bf-578d-4078-8304-2a556e109a80,unfeeling.com,expiring,,,high,low,9,Rabbitsfoot.com LLC d/b/a Oxygen.nyc,13/12/2004 19:17,13/12/2026 19:17
+9229af5f-720c-4acf-bdba-225dee372036,null.club,expiring,,,high,high,4,Tucows Domains Inc.,03/01/2020 00:22,03/01/2027 00:22
+71e2ba28-b6b5-4fa2-a8fe-478e9ef6027b,hosts.beer,expiring,,,high,low,5,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),08/12/2025 19:08,08/12/2026 19:08
+92bf7b87-fdf5-4711-8dfe-7e8f1d39f416,father.academy,expiring,,,high,low,6,OVH SAS,21/12/2024 11:42,21/12/2026 11:42
+9e113ec0-596b-419d-9e39-9dbcc672a54f,momentum.credit,expiring,,,high,medium,8,"NameCheap, Inc.",17/01/2026 21:45,17/01/2027 21:45
+28ecf280-328b-4ae4-9f9e-d88c52c6bd11,starter.onl,expiring,,,high,low,7,Dynadot Inc,15/12/2025 16:33,15/12/2026 16:33
+ddb5d433-1b9a-4333-9302-cf43c115889d,donor.ca,expiring,,,high,medium,5,Grape Inc.,05/01/2006 21:06,05/01/2027 05:00
+b751127d-dcde-42b4-8a16-3c9771746410,lit.photos,expiring,,,high,medium,3,"GoDaddy.com, LLC",06/01/2026 15:38,06/01/2027 15:38
+543a407a-2265-4bab-bc62-ccba646d6742,sinkroom.com,expiring,,,high,high,8,"GoDaddy.com, LLC",25/12/2025 13:54,25/12/2026 13:54
+ae40c2eb-a669-4725-823e-aa4da1a4bd85,moon.directory,expiring,,,high,medium,4,"GoDaddy.com, LLC",08/01/2021 04:33,08/01/2027 04:33
+a0467ed9-f1d1-4aed-b71b-7acde4b8b22f,cogent.bet,expiring,,,high,low,6,Dynadot Inc,20/12/2024 05:59,20/12/2026 05:59
+08df0af8-a533-452a-b2a6-fc1585c8eede,spokesman.life,expiring,,,high,low,9,"GMO Internet Group, Inc. d/b/a Onamae.com",16/01/2020 12:21,16/01/2027 12:21
+57cf2d14-58bf-41f0-8051-33c35fca0c91,patient.team,expiring,,,high,low,7,"Sav.com, LLC - 6",11/01/2026 15:16,11/01/2027 15:16
+71bd1c70-5366-4404-968c-63723854ecad,fintech.tech,expiring,,,high,low,7,Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn),16/12/2016 03:03,16/12/2026 23:59
+75c870d6-1b71-424f-b38a-08fc336e4258,joseph.diamonds,expiring,,,high,low,6,"NameCheap, Inc.",16/12/2025 15:53,16/12/2026 15:53
+bb6a3d10-98bd-4d62-a5ac-d8ac169d4c75,skid.best,expiring,,,high,low,4,"NameCheap, Inc.",04/01/2026 23:00,04/01/2027 23:59
+6ab4ea3b-0540-4360-bec2-963e679a6896,craftsman.uk,expiring,,,high,low,9,Ionos SE,12/12/2016 17:57,12/12/2026 17:57
+1c87e098-de59-4602-93af-2b96f907a634,file.homes,expiring,,,high,low,4,"Spaceship, Inc.",17/01/2026 15:35,17/01/2027 23:59
+777aa561-6289-455d-a6de-12a74353abe7,uturn.ventures,expiring,,,high,low,6,"GoDaddy.com, LLC",10/12/2025 10:05,10/12/2026 10:05

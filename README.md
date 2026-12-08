@@ -42,14 +42,14 @@ The first 20 names of the file in alphabetical order.
 | accountability.to | expiring | —              | —             | low    | 14     |
 | acetate.pro       | expiring | —              | —             | low    | 7      |
 | actively.ca       | expiring | —              | —             | low    | 8      |
-| add.global        | expiring | —              | —             | low    | 3      |
 | adequate.space    | expiring | —              | —             | low    | 8      |
 | adolescent.top    | expiring | —              | —             | low    | 10     |
 | advantage.org     | expiring | —              | —             | medium | 9      |
+| aerodyne.uk       | expiring | —              | —             | low    | 8      |
 | aestivate.xyz     | expiring | —              | —             | low    | 9      |
 | afebrile.beer     | expiring | —              | —             | low    | 8      |
-| agave.builders    | expiring | —              | —             | low    | 5      |
-| agency.lifestyle  | expiring | —              | —             | low    | 6      |
+| agentic.claims    | expiring | —              | —             | medium | 7      |
+| agentic.forex     | expiring | —              | —             | medium | 7      |
 
 ## What is in the data
 
