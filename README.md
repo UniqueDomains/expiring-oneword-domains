@@ -30,6 +30,8 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status   | purchase_price | renewal_price | demand | length |
 | ----------------- | -------- | -------------- | ------------- | ------ | ------ |
+| aba.care          | expiring | —              | —             | medium | 3      |
+| abbot.id          | expiring | —              | —             | low    | 5      |
 | abc.associates    | expiring | —              | —             | medium | 3      |
 | abcd.club         | expiring | —              | —             | low    | 4      |
 | abstracts.io      | expiring | —              | —             | low    | 9      |
@@ -40,16 +42,14 @@ The first 20 names of the file in alphabetical order.
 | access.delivery   | expiring | —              | —             | medium | 6      |
 | accountability.io | expiring | —              | —             | low    | 14     |
 | accountability.to | expiring | —              | —             | low    | 14     |
+| accountancy.cc    | expiring | —              | —             | low    | 11     |
 | acetate.pro       | expiring | —              | —             | low    | 7      |
 | actively.ca       | expiring | —              | —             | low    | 8      |
 | adequate.space    | expiring | —              | —             | low    | 8      |
 | adolescent.top    | expiring | —              | —             | low    | 10     |
+| advance.it        | expiring | —              | —             | medium | 7      |
 | advantage.org     | expiring | —              | —             | medium | 9      |
 | aerodyne.uk       | expiring | —              | —             | low    | 8      |
-| aestivate.xyz     | expiring | —              | —             | low    | 9      |
-| afebrile.beer     | expiring | —              | —             | low    | 8      |
-| agentic.claims    | expiring | —              | —             | medium | 7      |
-| agentic.forex     | expiring | —              | —             | medium | 7      |
 
 ## What is in the data
 
