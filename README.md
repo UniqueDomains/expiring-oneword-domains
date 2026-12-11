@@ -37,6 +37,7 @@ The first 20 names of the file in alphabetical order.
 | abstracts.io      | expiring | —              | —             | low    | 9      |
 | abundant.ink      | expiring | —              | —             | medium | 8      |
 | academy.monster   | expiring | —              | —             | medium | 7      |
+| acara.world       | expiring | —              | —             | low    | 5      |
 | accepting.org     | expiring | —              | —             | low    | 9      |
 | access.delivery   | expiring | —              | —             | medium | 6      |
 | accountability.io | expiring | —              | —             | low    | 14     |
@@ -48,8 +49,7 @@ The first 20 names of the file in alphabetical order.
 | adolescent.top    | expiring | —              | —             | low    | 10     |
 | advance.it        | expiring | —              | —             | medium | 7      |
 | advantage.org     | expiring | —              | —             | medium | 9      |
-| aerodyne.uk       | expiring | —              | —             | low    | 8      |
-| aestivate.xyz     | expiring | —              | —             | low    | 9      |
+| aed.show          | expiring | —              | —             | low    | 3      |
 
 ## What is in the data
 
