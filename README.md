@@ -34,6 +34,7 @@ The first 20 names of the file in alphabetical order.
 | abbot.id          | expiring | —              | —             | low    | 5      |
 | abc.associates    | expiring | —              | —             | medium | 3      |
 | abcd.club         | expiring | —              | —             | low    | 4      |
+| absence.io        | expiring | —              | —             | low    | 7      |
 | abstracts.io      | expiring | —              | —             | low    | 9      |
 | abundant.ink      | expiring | —              | —             | medium | 8      |
 | academy.monster   | expiring | —              | —             | medium | 7      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | adolescent.top    | expiring | —              | —             | low    | 10     |
 | advance.it        | expiring | —              | —             | medium | 7      |
 | advantage.org     | expiring | —              | —             | medium | 9      |
-| aed.show          | expiring | —              | —             | low    | 3      |
 
 ## What is in the data
 
