@@ -32,7 +32,6 @@ The first 20 names of the file in alphabetical order.
 | ----------------- | -------- | -------------- | ------------- | ------ | ------ |
 | aba.care          | expiring | —              | —             | medium | 3      |
 | abbot.id          | expiring | —              | —             | low    | 5      |
-| abc.associates    | expiring | —              | —             | medium | 3      |
 | abcd.club         | expiring | —              | —             | low    | 4      |
 | absence.io        | expiring | —              | —             | low    | 7      |
 | abstracts.io      | expiring | —              | —             | low    | 9      |
@@ -44,12 +43,13 @@ The first 20 names of the file in alphabetical order.
 | accountability.io | expiring | —              | —             | low    | 14     |
 | accountability.to | expiring | —              | —             | low    | 14     |
 | accountancy.cc    | expiring | —              | —             | low    | 11     |
+| accrescent.net    | expiring | —              | —             | low    | 10     |
+| acolyte.co        | expiring | —              | —             | low    | 7      |
+| actionable.coach  | expiring | —              | —             | low    | 10     |
 | actively.ca       | expiring | —              | —             | low    | 8      |
 | acumen.id         | expiring | —              | —             | medium | 6      |
-| adequate.space    | expiring | —              | —             | low    | 8      |
 | adolescent.top    | expiring | —              | —             | low    | 10     |
 | advance.it        | expiring | —              | —             | medium | 7      |
-| advantage.org     | expiring | —              | —             | medium | 9      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 60,497 names in the live list today.
+- The files hold 1,000 rows of the 60,497 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
