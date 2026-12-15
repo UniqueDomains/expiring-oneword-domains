@@ -38,8 +38,7 @@ The first 20 names of the file in alphabetical order.
 | abundant.ink      | expiring | —              | —             | medium | 8      |
 | academy.monster   | expiring | —              | —             | medium | 7      |
 | acara.world       | expiring | —              | —             | low    | 5      |
-| accepting.org     | expiring | —              | —             | low    | 9      |
-| access.delivery   | expiring | —              | —             | medium | 6      |
+| access.delivery   | expiring | —              | —             | high   | 6      |
 | accountability.io | expiring | —              | —             | low    | 14     |
 | accountability.to | expiring | —              | —             | low    | 14     |
 | accountancy.cc    | expiring | —              | —             | low    | 11     |
@@ -50,6 +49,7 @@ The first 20 names of the file in alphabetical order.
 | acumen.id         | expiring | —              | —             | medium | 6      |
 | adolescent.top    | expiring | —              | —             | low    | 10     |
 | advance.it        | expiring | —              | —             | medium | 7      |
+| advantage.org     | expiring | —              | —             | medium | 9      |
 
 ## What is in the data
 
