@@ -28,28 +28,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/expiring-one-word
 
 The first 20 names of the file in alphabetical order.
 
-| domain            | status   | purchase_price | renewal_price | demand | length |
-| ----------------- | -------- | -------------- | ------------- | ------ | ------ |
-| aba.care          | expiring | —              | —             | medium | 3      |
-| abbot.id          | expiring | —              | —             | low    | 5      |
-| abcd.club         | expiring | —              | —             | low    | 4      |
-| absence.io        | expiring | —              | —             | low    | 7      |
-| abstracts.io      | expiring | —              | —             | low    | 9      |
-| abundant.ink      | expiring | —              | —             | medium | 8      |
-| academy.monster   | expiring | —              | —             | medium | 7      |
-| acara.world       | expiring | —              | —             | low    | 5      |
-| access.delivery   | expiring | —              | —             | high   | 6      |
-| accountability.io | expiring | —              | —             | low    | 14     |
-| accountability.to | expiring | —              | —             | low    | 14     |
-| accountancy.cc    | expiring | —              | —             | low    | 11     |
-| accrescent.net    | expiring | —              | —             | low    | 10     |
-| acolyte.co        | expiring | —              | —             | low    | 7      |
-| actionable.coach  | expiring | —              | —             | low    | 10     |
-| actively.ca       | expiring | —              | —             | low    | 8      |
-| acumen.id         | expiring | —              | —             | medium | 6      |
-| adolescent.top    | expiring | —              | —             | low    | 10     |
-| advance.it        | expiring | —              | —             | medium | 7      |
-| advantage.org     | expiring | —              | —             | medium | 9      |
+| domain               | status   | purchase_price | renewal_price | demand | length |
+| -------------------- | -------- | -------------- | ------------- | ------ | ------ |
+| aba.care             | expiring | —              | —             | medium | 3      |
+| abbot.id             | expiring | —              | —             | low    | 5      |
+| abcd.club            | expiring | —              | —             | low    | 4      |
+| abm.vc               | expiring | —              | —             | medium | 3      |
+| absence.io           | expiring | —              | —             | low    | 7      |
+| abstracts.io         | expiring | —              | —             | low    | 9      |
+| abundant.ink         | expiring | —              | —             | medium | 8      |
+| academy.monster      | expiring | —              | —             | medium | 7      |
+| acara.world          | expiring | —              | —             | low    | 5      |
+| access.delivery      | expiring | —              | —             | high   | 6      |
+| accountability.io    | expiring | —              | —             | low    | 14     |
+| accountability.space | expiring | —              | —             | low    | 14     |
+| accountancy.cc       | expiring | —              | —             | low    | 11     |
+| accrescent.net       | expiring | —              | —             | low    | 10     |
+| acolyte.co           | expiring | —              | —             | low    | 7      |
+| actionable.coach     | expiring | —              | —             | medium | 10     |
+| actively.ca          | expiring | —              | —             | low    | 8      |
+| acumen.id            | expiring | —              | —             | medium | 6      |
+| adolescent.top       | expiring | —              | —             | low    | 10     |
+| advance.it           | expiring | —              | —             | medium | 7      |
 
 ## What is in the data
 
