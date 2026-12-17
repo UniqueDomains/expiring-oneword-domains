@@ -44,12 +44,12 @@ The first 20 names of the file in alphabetical order.
 | accountability.space | expiring | —              | —             | low    | 14     |
 | accountancy.cc       | expiring | —              | —             | low    | 11     |
 | accrescent.net       | expiring | —              | —             | low    | 10     |
+| achievement.io       | expiring | —              | —             | low    | 11     |
 | acolyte.co           | expiring | —              | —             | low    | 7      |
+| acre.energy          | expiring | —              | —             | low    | 4      |
 | actionable.coach     | expiring | —              | —             | medium | 10     |
 | actively.ca          | expiring | —              | —             | low    | 8      |
 | acumen.id            | expiring | —              | —             | medium | 6      |
-| adolescent.top       | expiring | —              | —             | low    | 10     |
-| advance.it           | expiring | —              | —             | medium | 7      |
 
 ## What is in the data
 
