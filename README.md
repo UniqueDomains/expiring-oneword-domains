@@ -1,8 +1,8 @@
-# Expiring One-Word Domains (60,497)
+# Expiring One-Word Domains (64,616)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expiring_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names close to their expiry date, refreshed every night, each with the day its registration ends. 60,497 names are in [the list](https://unique.domains/domains/expiring) today.
+1,000 one-word domain names close to their expiry date, refreshed every night, each with the day its registration ends. 64,616 names are in [the list](https://unique.domains/domains/expiring) today.
 
 If the owner does not renew, the word comes back on that ending, once. Drop catchers and investors follow these dates every day. A name may have been renewed, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -45,11 +45,11 @@ The first 20 names of the file in alphabetical order.
 | accountancy.cc       | expiring | —              | —             | low    | 11     |
 | accrescent.net       | expiring | —              | —             | low    | 10     |
 | achievement.io       | expiring | —              | —             | low    | 11     |
-| acolyte.co           | expiring | —              | —             | low    | 7      |
 | acre.energy          | expiring | —              | —             | low    | 4      |
 | actionable.coach     | expiring | —              | —             | medium | 10     |
 | actively.ca          | expiring | —              | —             | low    | 8      |
 | acumen.id            | expiring | —              | —             | medium | 6      |
+| additive.us          | expiring | —              | —             | low    | 8      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 60,497 names in the live list.
+- The files hold 1,000 rows of the 64,616 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
