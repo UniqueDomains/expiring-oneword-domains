@@ -1,8 +1,8 @@
-# Expiring One-Word Domains (65,633)
+# Expiring One-Word Domains (66,880)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_expiring_oneword_domains&utm_content=top_home).
 
-1,000 one-word domain names close to their expiry date, refreshed every night, each with the day its registration ends. 65,633 names are in [the list](https://unique.domains/domains/expiring) today.
+1,000 one-word domain names close to their expiry date, refreshed every night, each with the day its registration ends. 66,880 names are in [the list](https://unique.domains/domains/expiring) today.
 
 If the owner does not renew, the word comes back on that ending, once. Drop catchers and investors follow these dates every day. A name may have been renewed, so [check a name](https://unique.domains/availability) before you act on it.
 
@@ -40,6 +40,8 @@ The first 20 names of the file in alphabetical order.
 | abundant.ink         | expiring | —              | —             | medium | 8      |
 | academy.monster      | expiring | —              | —             | medium | 7      |
 | acara.world          | expiring | —              | —             | low    | 5      |
+| accepts.org          | expiring | —              | —             | low    | 7      |
+| acclaimed.app        | expiring | —              | —             | low    | 9      |
 | accountability.space | expiring | —              | —             | low    | 14     |
 | accountancy.cc       | expiring | —              | —             | low    | 11     |
 | accrescent.net       | expiring | —              | —             | low    | 10     |
@@ -48,8 +50,6 @@ The first 20 names of the file in alphabetical order.
 | acrobat.software     | expiring | —              | —             | high   | 7      |
 | actionable.coach     | expiring | —              | —             | medium | 10     |
 | actively.ca          | expiring | —              | —             | low    | 8      |
-| acumen.id            | expiring | —              | —             | medium | 6      |
-| additive.us          | expiring | —              | —             | low    | 8      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 65,633 names in the live list.
+- The files hold 1,000 rows of the 66,880 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
